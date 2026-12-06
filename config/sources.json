@@ -1,0 +1,26 @@
+{
+  "sources": [
+    {"name": "36氪", "type": "rss", "url": "https://www.36kr.com/feed", "weight": 3, "region": "cn", "section_hint": "商业"},
+    {"name": "界面新闻", "type": "rss", "url": "https://a.jiemian.com/index.php?m=article&a=rss", "weight": 3, "region": "cn", "section_hint": "商业"},
+    {"name": "钛媒体", "type": "rss", "url": "https://www.tmtpost.com/feed", "weight": 2, "region": "cn", "section_hint": "商业"},
+    {"name": "创业邦", "type": "rss", "url": "https://www.cyzone.cn/rss/", "weight": 2, "region": "cn", "section_hint": "资本"},
+    {"name": "量子位", "type": "rss", "url": "https://www.qbitai.com/feed", "weight": 3, "region": "cn", "section_hint": "AI"},
+    {"name": "雷锋网", "type": "rss", "url": "https://www.leiphone.com/feed", "weight": 2, "region": "cn", "section_hint": "AI"},
+    {"name": "爱范儿", "type": "rss", "url": "https://www.ifanr.com/feed", "weight": 2, "region": "cn", "section_hint": "科技"},
+    {"name": "IT之家", "type": "rss", "url": "https://www.ithome.com/rss/", "weight": 2, "region": "cn", "section_hint": "科技"},
+    {"name": "极客公园", "type": "rss", "url": "https://www.geekpark.net/rss", "weight": 2, "region": "cn", "section_hint": "科技"},
+    {"name": "少数派", "type": "rss", "url": "https://sspai.com/feed", "weight": 1, "region": "cn", "section_hint": "产品"},
+
+    {"name": "TechCrunch", "type": "rss", "url": "https://techcrunch.com/feed/", "weight": 2, "region": "oversea", "section_hint": "商业"},
+    {"name": "TechCrunch-AI", "type": "rss", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "weight": 3, "region": "oversea", "section_hint": "AI"},
+    {"name": "The Verge", "type": "rss", "url": "https://www.theverge.com/rss/index.xml", "weight": 1, "region": "oversea", "section_hint": "科技"},
+    {"name": "ArsTechnica", "type": "rss", "url": "https://feeds.arstechnica.com/arstechnica/technology-lab", "weight": 1, "region": "oversea", "section_hint": "科技"},
+    {"name": "ProductHunt", "type": "rss", "url": "https://www.producthunt.com/feed?category=artificial-intelligence", "weight": 2, "region": "oversea", "section_hint": "产品"},
+    {"name": "HackerNews", "type": "hn", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=60", "weight": 2, "region": "oversea", "section_hint": "科技"},
+
+    {"name": "百度热搜", "type": "baidu_hot", "url": "https://top.baidu.com/api/board?platform=wise&tab=realtime", "weight": 1, "region": "cn", "section_hint": "热榜"},
+    {"name": "头条热榜", "type": "toutiao_hot", "url": "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc", "weight": 1, "region": "cn", "section_hint": "热榜"},
+    {"name": "新浪财经滚动", "type": "sina_roll", "url": "https://feed.mix.sina.com.cn/api/roll/get?pageid=153&lid=2516&k=&num=50&page=1", "weight": 2, "region": "cn", "section_hint": "资本"}
+  ],
+  "notes": "全部源已实测连通（2026-12-06）。region=cn 国内可达，oversea 需海外网络；抓不到的源会被跳过并记入健康表。"
+}
