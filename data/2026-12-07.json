@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07 07:13",
+  "window_hours": 24,
+  "stats": {
+    "raw": 417,
+    "deduped": 400,
+    "scored_in": 68,
+    "picked": 16
+  },
+  "sections": {
+    "AI与科技": [
+      {
+        "title": "硬氪首发丨浙大量子安全团队重构密码体系，获超亿融资，已接入国家电网",
+        "url": "https://36kr.com/p/4098771042878469?f=rss",
+        "summary": "图源/企业 本文约 4600 字，建议阅读 11 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，抗量子计算密码（PQC）技术公司——杭州量安科技有限公司（下称“杭州量安”）近期已完成超亿元B轮及B+轮融资。本轮投资方包括隧道股份建元基金、中国电气装备科创基金、财通资本、三花弘道、本坚基金、台州科创、洪山资本、上城资本及杭州金投。本轮融资将重点用于抗量子计算密码核心技术研发（包括高性能密码产品、抗量子计算密码芯片、密码安全大模型等）、行业解决",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI与科技",
+        "keywords": [
+          "大模型",
+          "芯片",
+          "平台",
+          "融资"
+        ],
+        "strong_signals": [
+          "融资",
+          "B轮",
+          "大模型",
+          "芯片"
+        ],
+        "money_signals": [],
+        "score": 22,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "韩国将向大学生提供生成式AI付费服务的免费使用权",
+        "url": "https://36kr.com/newsflashes/4101338723779846?f=rss",
+        "summary": "IT之家 12 月 6 日消息，据韩联社报道，韩国教育部今日表示，将从明年 3 月起推进“大学生 AI 共同订阅支持项目”， 让大学生无需承担个人费用即可在学业和研究中使用生成式人工智能 。 韩国教育部计划明年全年为该项目向高校提供约 200 亿韩元 （IT之家注：现汇率约合 1.01 亿元人民币） 资助。预计该项目将以政府财政预算作为启动资金，高校同步分担部分订阅费用。 韩国教育部就项目推进背景强调称：“大学生的 AI 应用能力不仅影",
+        "sources": [
+          "36氪",
+          "界面新闻",
+          "IT之家"
+        ],
+        "published": "",
+        "section": "AI与科技",
+        "keywords": [
+          "AI",
+          "人工智能"
+        ],
+        "strong_signals": [
+          "付费",
+          "订阅"
+        ],
+        "money_signals": [
+          "付费"
+        ],
+        "score": 21,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金",
+        "url": "https://36kr.com/newsflashes/4100365850133767?f=rss",
+        "summary": "12月6日，AI云计算服务商CoreWeave敲定一笔规模达43亿美元的延迟提款定期贷款，以满足已签约客户的算力需求，并为进一步扩大AI基础设施规模提供资金支持。该笔贷款以数千块用于云计算基础设施的GPU作为抵押，获得投资级信用评级，贷款利率为有担保隔夜融资利率（SOFR）加300个基点。（新浪财经）",
+        "sources": [
+          "36氪",
+          "新浪财经滚动"
+        ],
+        "published": "",
+        "section": "AI与科技",
+        "keywords": [
+          "AI",
+          "算力",
+          "GPU",
+          "融资"
+        ],
+        "strong_signals": [
+          "融资",
+          "算力",
+          "GPU"
+        ],
+        "money_signals": [],
+        "score": 21,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+        "url": "https://36kr.com/p/4098629352489990?f=rss",
+        "summary": "今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生产 TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI与科技",
+        "keywords": [
+          "芯片",
+          "机器人",
+          "推理",
+          "开源"
+        ],
+        "strong_signals": [
+          "芯片",
+          "纳斯达克"
+        ],
+        "money_signals": [],
+        "score": 16,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "002774，宣布重要收购！切入算力、AI赛道",
+        "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-06/doc-inkcewfm3940154.shtml",
+        "summary": "快意电梯拟并购光通信检测公司。 12月6日晚间，快意电梯（002774）发布公告称，12月4日，公司与上海江木智能科技有限公司（以下简称“江木智能”或“标的公司”）及原股东签署...",
+        "sources": [
+          "新浪财经滚动"
+        ],
+        "published": "2026-12-06 17:37",
+        "section": "AI与科技",
+        "keywords": [
+          "AI",
+          "算力",
+          "收购",
+          "并购"
+        ],
+        "strong_signals": [
+          "收购",
+          "并购",
+          "算力"
+        ],
+        "money_signals": [],
+        "score": 16,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "商业与资本": [
+      {
+        "title": "快意电梯：拟4.68亿元取得江木智能60%股权",
+        "url": "https://36kr.com/newsflashes/4100470920856833?f=rss",
+        "summary": "36氪获悉，快意电梯公告，公司拟以自有及自筹资金4.68亿元取得江木智能60%股权并取得其控制权，标的公司是国内领先的光通信检测解决方案供应商，在CPO、NPO及高速率光模块测试设备领域具备核心技术优势。本次交易设置业绩承诺，标的公司原股东承诺标的公司在2026—2028年度累计实现净利润不低于2.1亿元，交易完成后，标的公司纳入公司合并报表范围，预计将对公司未来财务状况和经营成果产生积极影响。由于本次交易初步预计将形成约3.6亿元的商",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "商业与资本",
+        "keywords": [
+          "利润"
+        ],
+        "strong_signals": [
+          "净利润"
+        ],
+        "money_signals": [
+          "利润"
+        ],
+        "score": 13,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
+        "url": "https://www.tmtpost.com/8230831.html",
+        "summary": "综合三个层级的排名，行业中位数PE（整体法）是暴露行业困境的诚实标尺，层级偏离度则把\"谁被高估、谁被低估\"转化为可按图索骥的结构化坐标；在剔除亏损干扰后，A股估值呈现清晰的\"成长溢价集中于硬科技军工、价值折价留给红利与地产链\"的定价梯度。",
+        "sources": [
+          "钛媒体"
+        ],
+        "published": "2026-12-06 18:55",
+        "section": "商业与资本",
+        "keywords": [
+          "估值"
+        ],
+        "strong_signals": [
+          "亏损",
+          "估值"
+        ],
+        "money_signals": [
+          "定价",
+          "红利"
+        ],
+        "score": 13,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "豪威集团超84亿并购背后",
+        "url": "https://finance.sina.com.cn/stock/s/2026-12-06/doc-inkcfapn7158047.shtml",
+        "summary": "来源：资本秘闻 豪威集团（603501）拟大手笔“追光”一事受到市场广泛关注。12月4日晚间，豪威集团披露公告称，拟84.29亿元收购南京镭芯光电股份有限公司（以下简称“镭芯光电...",
+        "sources": [
+          "新浪财经滚动"
+        ],
+        "published": "2026-12-06 20:10",
+        "section": "商业与资本",
+        "keywords": [
+          "收购",
+          "并购"
+        ],
+        "strong_signals": [
+          "收购",
+          "并购"
+        ],
+        "money_signals": [],
+        "score": 12,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "稳市政策效果持续显现，多路资金加力入市",
+        "url": "https://36kr.com/newsflashes/4101352216675586?f=rss",
+        "summary": "上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。据了解，10月初以来，A股上市公司回购增持实施金额超过600亿元，股票型ETF净申购近8000亿元；11月30日以来，新增融资买入额1900亿元左右。在业内人士看来，从产业资本真金白银投入，到杠杆资金理性回流，再到“国家队”持续加码，多路资金以更大力度入市，政策工具箱的充实",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "商业与资本",
+        "keywords": [
+          "融资",
+          "上市"
+        ],
+        "strong_signals": [
+          "融资"
+        ],
+        "money_signals": [],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "美国证券交易所新增隔夜交易时段，每日交易时间延至23小时",
+        "url": "https://36kr.com/newsflashes/4101330685920265?f=rss",
+        "summary": "当地时间12月6日，美国纳斯达克股票交易所和纽交所旗下电子交易所Arca正式转向“23/5”交易模式，即每周5天、每天23小时交易。此次转向“23/5”交易模式大幅扩展了交易窗口，新增了美东时间21时至次日凌晨4时的“隔夜交易”时段。为进行系统维护，美东时间20时至21时将暂停交易。（央视新闻）",
+        "sources": [
+          "36氪",
+          "界面新闻"
+        ],
+        "published": "",
+        "section": "商业与资本",
+        "keywords": [],
+        "strong_signals": [
+          "纳斯达克"
+        ],
+        "money_signals": [],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "跨境与供应链": [
+      {
+        "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
+        "url": "https://www.ithome.com/1/037/790.htm",
+        "summary": "IT之家 12 月 6 日消息，据外媒 CNBC 报道，美国股市今日迎来重要里程碑， 纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天 、 每天 23 小时交易模式 ，让美股市场进一步向全球投资者全天候开放。 长期以来 ， 美股交易时间基本都是美东时间 9:30 至 16:00 ，在此之外提供有限的盘前、盘后交易。此次调整让交易窗口大幅延长，新增美东时间 21:00 至次日 04:00 的隔夜交易时段，每晚 20:00 ",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-06 23:20",
+        "section": "跨境与供应链",
+        "keywords": [
+          "亚马逊"
+        ],
+        "strong_signals": [
+          "亚马逊",
+          "纳斯达克"
+        ],
+        "money_signals": [],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询",
+        "url": "https://www.ithome.com/1/037/786.htm",
+        "summary": "IT之家 12 月 6 日消息，据 BBC 援引多名知情人士的消息报道称，英伟达 CEO 黄仁勋在参议院遭到的严厉质询，或许只是该国科技巨头即将迎来考验的前奏。 消息人士表示，特朗普的白宫宴会厅翻修工程将受到民主党的严格审查。批评人士认为，各公司向宴会厅翻修项目捐款是为了换取对本届政府的影响力。 该消息人士认为， 所有为该项目出资的公司负责人“至少都将被传唤参加监督听证会” 。向该项目提供资金的公司包括苹果、Meta、微软、谷歌、亚马逊",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-06 22:37",
+        "section": "跨境与供应链",
+        "keywords": [
+          "亚马逊"
+        ],
+        "strong_signals": [
+          "亚马逊"
+        ],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+        "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+        "summary": "Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade. The post Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform t",
+        "sources": [
+          "FreightWaves"
+        ],
+        "published": "2026-12-06 20:00",
+        "section": "跨境与供应链",
+        "keywords": [
+          "freight"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "其他": [
+      {
+        "title": "重大调整 美股要“通宵”了",
+        "url": "https://m.baidu.com/s?word=%E9%87%8D%E5%A4%A7%E8%B0%83%E6%95%B4+%E7%BE%8E%E8%82%A1%E8%A6%81%E2%80%9C%E9%80%9A%E5%AE%B5%E2%80%9D%E4%BA%86&sa=fyb_news",
+        "summary": "来源：央视财经 美东时间12月6日晚9点，纳斯达克股票交易所将启动新增隔夜交易时段，每日交易时间延长至近23小时。按当地冬令时换算...",
+        "sources": [
+          "百度热搜",
+          "新浪财经滚动"
+        ],
+        "published": "",
+        "section": "其他",
+        "keywords": [],
+        "strong_signals": [
+          "纳斯达克"
+        ],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "法拉第未来被纳斯达克通知退市",
+        "url": "https://m.baidu.com/s?word=%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82&sa=fyb_news",
+        "summary": "百度热搜 第50位",
+        "sources": [
+          "百度热搜"
+        ],
+        "published": "",
+        "section": "其他",
+        "keywords": [],
+        "strong_signals": [
+          "纳斯达克"
+        ],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "互联网与平台": [
+      {
+        "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录，7 个平台面向行业开放共享",
+        "url": "https://www.ithome.com/1/037/776.htm",
+        "summary": "IT之家 12 月 6 日消息，12 月 6 日，国家航天局在 2026 珠海论坛上发布首批商业航天公共试验与中试验证平台目录， 首批共 7 个平台 。 官方介绍称，首批平台聚焦商业液体运载火箭动力系统及发动机试验、商业运载火箭和卫星综合环境试验 2 个方面，各平台将建立开放共享机制，面向商业航天企事业单位提供公共试验服务。 据官方公布信息，编制该目录是为统筹解决商业航天企业试验验证难、创新成本高和试验验证平台建设散、危险源头多等矛盾问",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-06 21:45",
+        "section": "互联网与平台",
+        "keywords": [
+          "平台"
+        ],
+        "strong_signals": [
+          "日活"
+        ],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "界面新闻",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "钛媒体",
+      "ok": true,
+      "fetched": 18,
+      "kept": 18
+    },
+    {
+      "source": "创业邦",
+      "ok": true,
+      "fetched": 30,
+      "kept": 0
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 2
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 1
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 2
+    },
+    {
+      "source": "IT之家",
+      "ok": true,
+      "fetched": 60,
+      "kept": 60
+    },
+    {
+      "source": "极客公园",
+      "ok": true,
+      "fetched": 30,
+      "kept": 2
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 1
+    },
+    {
+      "source": "TechCrunch",
+      "ok": true,
+      "fetched": 20,
+      "kept": 6
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 4
+    },
+    {
+      "source": "The Verge",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4
+    },
+    {
+      "source": "ArsTechnica",
+      "ok": true,
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "source": "ProductHunt",
+      "ok": true,
+      "fetched": 50,
+      "kept": 44
+    },
+    {
+      "source": "HackerNews",
+      "ok": true,
+      "fetched": 60,
+      "kept": 60
+    },
+    {
+      "source": "SupplyChainDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "FreightWaves",
+      "ok": true,
+      "fetched": 50,
+      "kept": 2
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "百度热搜",
+      "ok": true,
+      "fetched": 51,
+      "kept": 51
+    },
+    {
+      "source": "头条热榜",
+      "ok": true,
+      "fetched": 50,
+      "kept": 50
+    },
+    {
+      "source": "新浪财经滚动",
+      "ok": true,
+      "fetched": 50,
+      "kept": 50
+    }
+  ]
+}
