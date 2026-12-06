@@ -315,6 +315,7 @@ def main():
                 it["source"] = s["name"]
                 it["weight"] = s.get("weight", 1)
                 it["hint"] = s.get("section_hint", "")
+                it["gate"] = s.get("gate", "")
                 pool.append(it)
                 kept += 1
             health.append({"source": s["name"], "ok": True, "fetched": len(items), "kept": kept})
@@ -337,7 +338,8 @@ def main():
         else:
             clusters.append({"key": key, "title": it["title"], "url": it["url"],
                              "summary": it["summary"], "published": it["published"],
-                             "sources": [it["source"]], "weight": it["weight"], "hint": it["hint"]})
+                             "sources": [it["source"]], "weight": it["weight"],
+                             "hint": it["hint"], "gate": it.get("gate", "")})
 
     # 打分与筛选
     results = []
@@ -348,8 +350,8 @@ def main():
             continue
         kws, money_hits = matched_keywords(text, sections, money)
         strongs = strong_hits(text, strong)
-        if not strongs and len(kws) < 2:
-            continue  # 既无强商业信号、也无两个以上关键词，不入选
+        if not strongs and len(kws) < 3 and c.get("gate") != "source":
+            continue  # 既无强商业信号、也无三个以上关键词，且非行业垂直源，不入选
         score = c["weight"] + 3 * len(strongs) + 1 * len(kws)
         score += recency_bonus(c["published"], now)
         score += max(0, len(c["sources"]) - 1) * 2
