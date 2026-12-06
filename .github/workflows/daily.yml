@@ -1,0 +1,34 @@
+name: daily-collect
+
+on:
+  schedule:
+    # UTC 23:00 = 北京 07:00
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 采集与筛选
+        run: python scripts/collect.py --hours 24
+
+      - name: 提交产物
+        run: |
+          git config user.name "hotspot-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data reports
+          if git diff --staged --quiet; then
+            echo "无变更"
+          else
+            git commit -m "data: $(date -u +%F) 每日采集"
+            git push
+          fi
