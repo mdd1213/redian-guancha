@@ -18,9 +18,15 @@
     {"name": "ProductHunt", "type": "rss", "url": "https://www.producthunt.com/feed?category=artificial-intelligence", "weight": 2, "region": "oversea", "section_hint": "产品"},
     {"name": "HackerNews", "type": "hn", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=60", "weight": 2, "region": "oversea", "section_hint": "科技"},
 
+    {"name": "SupplyChainDive", "type": "rss", "url": "https://www.supplychaindive.com/feeds/news/", "weight": 3, "region": "oversea", "section_hint": "供应链", "gate": "source"},
+    {"name": "RetailDive", "type": "rss", "url": "https://www.retaildive.com/feeds/news/", "weight": 2, "region": "oversea", "section_hint": "跨境电商", "gate": "source"},
+    {"name": "ModernRetail", "type": "rss", "url": "https://www.modernretail.co/feed/", "weight": 3, "region": "oversea", "section_hint": "跨境电商", "gate": "source"},
+    {"name": "FreightWaves", "type": "rss", "url": "https://www.freightwaves.com/feed", "weight": 2, "region": "oversea", "section_hint": "供应链", "gate": "source"},
+    {"name": "Amazon官方", "type": "rss", "url": "https://www.aboutamazon.com/rss.xml", "weight": 3, "region": "oversea", "section_hint": "亚马逊", "gate": "source"},
+
     {"name": "百度热搜", "type": "baidu_hot", "url": "https://top.baidu.com/api/board?platform=wise&tab=realtime", "weight": 1, "region": "cn", "section_hint": "热榜"},
     {"name": "头条热榜", "type": "toutiao_hot", "url": "https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc", "weight": 1, "region": "cn", "section_hint": "热榜"},
     {"name": "新浪财经滚动", "type": "sina_roll", "url": "https://feed.mix.sina.com.cn/api/roll/get?pageid=153&lid=2516&k=&num=50&page=1", "weight": 2, "region": "cn", "section_hint": "资本"}
   ],
-  "notes": "全部源已实测连通（2026-12-06）。region=cn 国内可达，oversea 需海外网络；抓不到的源会被跳过并记入健康表。"
+  "notes": "23 个源，2026-12-06 逐个实测连通。gate=source 表示行业垂直源自带商业属性，免关键词门槛。region=cn 国内可达，oversea 需海外网络。"
 }
