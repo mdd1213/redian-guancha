@@ -1,21 +1,27 @@
 {
+  "updated": "2026-12-07",
+  "note": "只收 AI 变现、独立开发、跨境卖家政策类源；大额并购/资本市场/社会新闻类已剔除",
   "sources": [
-    {"name": "36氪", "type": "rss", "url": "https://www.36kr.com/feed", "weight": 1, "region": "cn", "section_hint": "AI工具与产品"},
-    {"name": "量子位", "type": "rss", "url": "https://www.qbitai.com/feed", "weight": 3, "region": "cn", "section_hint": "AI工具与产品"},
-    {"name": "极客公园", "type": "rss", "url": "https://www.geekpark.net/rss", "weight": 2, "region": "cn", "section_hint": "AI工具与产品"},
-    {"name": "爱范儿", "type": "rss", "url": "https://www.ifanr.com/feed", "weight": 1, "region": "cn", "section_hint": "AI工具与产品"},
-    {"name": "雷锋网", "type": "rss", "url": "https://www.leiphone.com/feed", "weight": 1, "region": "cn", "section_hint": "AI工具与产品"},
-    {"name": "少数派", "type": "rss", "url": "https://sspai.com/feed", "weight": 2, "region": "cn", "section_hint": "AI工具与产品"},
-
-    {"name": "TechCrunch-AI", "type": "rss", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "weight": 2, "region": "oversea", "section_hint": "AI工具与产品"},
-    {"name": "ProductHunt-AI", "type": "rss", "url": "https://www.producthunt.com/feed?category=artificial-intelligence", "weight": 1, "region": "oversea", "section_hint": "AI工具与产品"},
-    {"name": "OpenAI官方", "type": "rss", "url": "https://openai.com/blog/rss.xml", "weight": 2, "region": "oversea", "section_hint": "AI工具与产品"},
-    {"name": "SimonWillison", "type": "rss", "url": "https://simonwillison.net/atom/everything/", "weight": 2, "region": "oversea", "section_hint": "AI工具与产品", "gate": "source"},
-    {"name": "LatentSpace", "type": "rss", "url": "https://www.latent.space/feed", "weight": 1, "region": "oversea", "section_hint": "AI工具与产品"},
-    {"name": "HackerNews-独立开发", "type": "hn", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=side%20project", "weight": 1, "region": "oversea", "section_hint": "一人公司"},
-
-    {"name": "ModernRetail", "type": "rss", "url": "https://www.modernretail.co/feed/", "weight": 1, "region": "oversea", "section_hint": "跨境出海", "gate": "source"},
-    {"name": "Amazon官方", "type": "rss", "url": "https://www.aboutamazon.com/rss.xml", "weight": 3, "region": "oversea", "section_hint": "跨境出海", "gate": "source"}
-  ],
-  "notes": "14 个源，2026-12-07 重构：只围绕 AI 工具与变现、独立开发/一人公司、跨境 AI 补贴与政策。已剔除界面/钛媒体/创业邦/新浪财经滚动/百度热搜/头条热榜（大额并购与社会新闻）、白鲸出海（问答帖）、人人都是产品经理（方法论稿）、SupplyChainDive/RetailDive/FreightWaves（纯物流干线）、IT之家/The Verge/ArsTechnica（参数发布）。gate=source 表示垂直商业源，免关键词门槛。"
+    {"name": "36氪", "url": "https://www.36kr.com/feed", "type": "rss", "weight": 1, "section_hint": ""},
+    {"name": "量子位", "url": "https://www.qbitai.com/feed", "type": "rss", "weight": 3, "section_hint": "AI工具与产品"},
+    {"name": "极客公园", "url": "https://www.geekpark.net/rss", "type": "rss", "weight": 2, "section_hint": ""},
+    {"name": "爱范儿", "url": "https://www.ifanr.com/feed", "type": "rss", "weight": 1, "section_hint": ""},
+    {"name": "雷锋网", "url": "https://www.leiphone.com/feed", "type": "rss", "weight": 1, "section_hint": ""},
+    {"name": "少数派", "url": "https://sspai.com/feed", "type": "rss", "weight": 2, "section_hint": ""},
+    {"name": "ProductHunt-AI", "url": "https://www.producthunt.com/feed?category=artificial-intelligence", "type": "rss", "weight": 2, "section_hint": "AI工具与产品"},
+    {"name": "ProductHunt-营销", "url": "https://www.producthunt.com/feed?category=marketing", "type": "rss", "weight": 2, "section_hint": "内容变现"},
+    {"name": "ProductHunt-效率", "url": "https://www.producthunt.com/feed?category=productivity", "type": "rss", "weight": 2, "section_hint": "AI工具与产品"},
+    {"name": "ProductHunt-开发者工具", "url": "https://www.producthunt.com/feed?category=developer-tools", "type": "rss", "weight": 1, "section_hint": "一人公司"},
+    {"name": "TechCrunch-AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "type": "rss", "weight": 2, "section_hint": "AI工具与产品"},
+    {"name": "OpenAI官方", "url": "https://openai.com/blog/rss.xml", "type": "rss", "weight": 2, "section_hint": "AI工具与产品"},
+    {"name": "SimonWillison", "url": "https://simonwillison.net/atom/everything/", "type": "rss", "weight": 2, "section_hint": "AI工具与产品", "gate": "source"},
+    {"name": "LatentSpace", "url": "https://www.latent.space/feed", "type": "rss", "weight": 1, "section_hint": "AI工具与产品"},
+    {"name": "Stripe博客", "url": "https://stripe.com/blog/feed.rss", "type": "rss", "weight": 1, "section_hint": "内容变现", "gate": "source"},
+    {"name": "HackerNews-独立开发", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=side%20project", "type": "hn", "weight": 2, "section_hint": "一人公司"},
+    {"name": "HackerNews-ShowHN", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=show%20hn", "type": "hn", "weight": 1, "section_hint": "一人公司"},
+    {"name": "HackerNews-营收", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=40&query=revenue", "type": "hn", "weight": 1, "section_hint": "一人公司"},
+    {"name": "ModernRetail", "url": "https://www.modernretail.co/feed/", "type": "rss", "weight": 1, "section_hint": "跨境出海", "gate": "source"},
+    {"name": "RetailDive", "url": "https://www.retaildive.com/feeds/news/", "type": "rss", "weight": 1, "section_hint": "跨境出海", "gate": "source"},
+    {"name": "Amazon官方", "url": "https://www.aboutamazon.com/rss.xml", "type": "rss", "weight": 3, "section_hint": "跨境出海", "gate": "source"}
+  ]
 }
