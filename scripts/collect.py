@@ -239,6 +239,9 @@ def similar(a, b):
 
 
 def classify(title, summary, hint, sections):
+    # 源的栏目归属优先：每个源在 sources.json 里已写明 section_hint，先信它
+    if hint and hint in sections:
+        return hint
     text = (title + " " + summary).lower()
     best, best_score = None, 0.0
     for name, cfg in sections.items():
@@ -350,8 +353,8 @@ def main():
             continue
         kws, money_hits = matched_keywords(text, sections, money)
         strongs = strong_hits(text, strong)
-        if not strongs and len(kws) < 3 and c.get("gate") != "source":
-            continue  # 既无强商业信号、也无三个以上关键词，且非行业垂直源，不入选
+        if not strongs and len(kws) < 2 and c.get("gate") != "source":
+            continue  # 既无强商业信号、也无两个以上关键词，且非行业垂直源，不入选
         score = c["weight"] + 3 * len(strongs) + 1 * len(kws)
         score += recency_bonus(c["published"], now)
         score += max(0, len(c["sources"]) - 1) * 2
@@ -397,7 +400,7 @@ def main():
     (ROOT / "data" / f"{day}.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    order = ["AI与科技", "互联网与平台", "商业与资本", "跨境与供应链", "其他"]
+    order = ["AI工具与产品", "内容变现", "跨境出海", "一人公司", "其他"]
     lines = [f"# 热点观察 · {day}", "",
              f"采集 {now.strftime('%Y-%m-%d %H:%M')}（UTC+8），窗口 {args.hours}h｜"
              f"原始 {len(pool)} → 判重 {len(clusters)} → 过线 {len(results)} → 入报 {picked}", ""]
