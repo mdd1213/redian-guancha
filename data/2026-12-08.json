@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08 07:28",
+  "window_hours": 24,
+  "stats": {
+    "raw": 303,
+    "deduped": 251,
+    "scored_in": 59,
+    "picked": 16
+  },
+  "sections": {
+    "AI工具与产品": [
+      {
+        "title": "扣子官宣品牌升级为“TRAE轻量版”",
+        "url": "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html",
+        "summary": "据扣子官方公告，12 月 11 日起，扣子将更名为“TRAE 轻量版”，网页、客户端和 App 将同步启用新名称和品牌标识。更名后，扣子将纳入 TRAE 产品体系，用户原有的产品功能、已获得的权益和工作区数据保持不变。 新的官网域名将于 12 月 11 日同步启用，原扣子官网将迁至 lite.trae.cn，扣子编程将迁至 code-lite.trae.cn。此次域名调整不影响已部署服务和现有 API 调用地址。 此次升级也将打通两端的",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-07 18:22",
+        "section": "AI工具与产品",
+        "keywords": [
+          "API"
+        ],
+        "strong_signals": [
+          "订阅",
+          "会员",
+          "标识"
+        ],
+        "money_signals": [
+          "订阅"
+        ],
+        "score": 15,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "国产大模型，出了一口恶气",
+        "url": "http://www.geekpark.net/news/375027",
+        "summary": "作者｜宇航猿 编辑｜靖宇 刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。 一头是海外巨头收紧了反蒸馏防线。10 月中旬，Anthropic 升级防护，声称把平台上疑似外部提取的推理数据压低了九成以上；到了 11 月 20 日，OpenAI 新版使用政策正式生效，明令禁止用它的模型输出去训练竞品、搭建强化学习环境或提供评分反馈。很快，外媒就传出国内部分团队研发成本抬升、被迫寻找替代方案的消息。 另一头，外部算力供应的口子也在迅",
+        "sources": [
+          "极客公园"
+        ],
+        "published": "2026-12-07 22:19",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "大模型",
+          "算力",
+          "芯片",
+          "推理",
+          "训练",
+          "工具",
+          "平台"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 13,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+        "url": "http://www.geekpark.net/news/375030",
+        "summary": "作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款 内部代号 M78 的模型测试名额。 几轮实测下来，我们一致认为，至少在前端、视觉编程等方向，这款模型有很大概率冲击国模 SOTA，甚至和 GPT 6.2 Astra、Claude fable5.2 坐一桌。 但对比到一半，大家突然发现，好像有一点点不对。 M78 是什么？是传说中的光之国，是距离地球 300 万光年，猎户座最明亮的弥漫反射星云，还是「光",
+        "sources": [
+          "极客公园"
+        ],
+        "published": "2026-12-08 01:43",
+        "section": "AI工具与产品",
+        "keywords": [
+          "大模型",
+          "GPT",
+          "Claude",
+          "开源模型",
+          "开源"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Xtensio for Claude and ChatGPT",
+        "url": "https://www.producthunt.com/products/xtensio",
+        "summary": "AI researches, writes, designs. Team edits. Client says yes. Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率"
+        ],
+        "published": "2026-12-07 22:54",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "GPT",
+          "Claude"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "最前线丨IFA CEO莱夫·林德纳：中国科技出海，欧洲消费者只为“看得见的收益”买单",
+        "url": "https://36kr.com/p/4102042111640840?f=rss",
+        "summary": "作者丨欧雪 编辑丨袁斯来 近日，在IFA媒体圆桌深圳站，IFA Management CEO莱夫·林德纳（Leif Lindner）与中国媒体进行了一场小范围交流。 林德纳宣布，IFA 2027将推出新平台“IFA Frontier”，把现有的IFA Next初创展区与Computing & Gaming整合进一个更大的生态框架，覆盖AI、计算、半导体、Physical AI、机器人和新兴技术。用他的话说，IFA不只展示成品，还要展示\"",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "平台"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "pagent",
+        "url": "https://www.producthunt.com/products/pagent",
+        "summary": "A/B tests without the work. Your AI Experiment Engineer Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-07 23:06",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Wellows 2.0",
+        "url": "https://www.producthunt.com/products/wellows-3",
+        "summary": "Get cited in ChatGPT and Google AI, and stay cited Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-07 20:13",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Singularity",
+        "url": "https://www.producthunt.com/products/hawky-3",
+        "summary": "Paid Marketing Agentified Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-07 14:40",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "Postproxy Ads",
+        "url": "https://www.producthunt.com/products/postproxy",
+        "summary": "Boost posts and run ad campaigns via API or your agent Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-07 22:28",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent",
+          "API"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: A 344 KB tool that explains why your old AMD GPU faults on ROCm 7",
+        "url": "https://github.com/Sophia-Thickums/gfxcheck",
+        "summary": "HN 1 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-08 05:40",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "GPU"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Agent-librarian – find the stale notes in Claude Code's memory",
+        "url": "https://github.com/gesposito/agent-librarian",
+        "summary": "HN 1 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-08 05:08",
+        "section": "一人公司",
+        "keywords": [
+          "Claude",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Kavanah – project management your AI agents can operate",
+        "url": "https://kavanah.ai",
+        "summary": "HN 1 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-08 04:59",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "跨境出海": [
+      {
+        "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
+        "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
+        "summary": "A slow fall season created excess inventory heading into the four-day shopping period, which led to incremental discounts despite an overall year-over-year retail sales increase.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-08 02:40",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Grove Collaborative at risk of NYSE delisting, again",
+        "url": "https://www.retaildive.com/news/grove-collaborative-risk-delisting-nyse-notice/876552/",
+        "summary": "The e-commerce retailer — which is dealing with declining sales — is no longer in compliance with the market’s $1 minimum trading price requirement.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-08 00:50",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail",
+          "listing"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Unseasonably warm weather hurt Q3 sales — was it preventable?",
+        "url": "https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "summary": "An unseasonably warm October worldwide — the warmest on record, in fact — has been a hot topic on retailers’ earnings calls over the last month. For many, delayed demand for cold-weather categories weighed on performance",
+        "sources": [
+          "ModernRetail"
+        ],
+        "published": "2026-12-07 23:00",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "All Children’s Place stores to close despite $31M bid",
+        "url": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
+        "summary": "As part of the retailer’s bankruptcy, its largest shareholder has offered cash for its intellectual property but not its operations.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-08 01:09",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10
+    },
+    {
+      "source": "极客公园",
+      "ok": true,
+      "fetched": 30,
+      "kept": 3
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 6
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 14
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 49
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 21
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 40
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 48
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 7
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1447,
+      "kept": 0
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 2
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 1
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 9
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 6
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 1
+    }
+  ]
+}
