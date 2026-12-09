@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 07:34",
+  "window_hours": 24,
+  "stats": {
+    "raw": 304,
+    "deduped": 257,
+    "scored_in": 64,
+    "picked": 15
+  },
+  "sections": {
+    "一人公司": [
+      {
+        "title": "一个人加上AI，从做产品走到做生意｜「了不起的OPC」嘉宾金句",
+        "url": "https://36kr.com/p/4104846075037193?f=rss",
+        "summary": "11月27日，WISE2026商业之王「了不起的OPC」分会场在北京亦庄举行。23位嘉宾从各自的实践出发，分享了他们对个人创业、商业验证和协作方式的判断。 一人公司（OPC）受到关注，背后是创业顺序的变化。第一版产品可以更早交到用户手里，创始人也就能更早知道谁愿意用、谁愿意付费，再决定下一步投入多少、需要和谁合作。 公司的分工也在跟着变。创始人可以把精力放在自己最懂的业务上，借助AI和外部协作，把生产和交付组织起来。对熟悉某个行业的人来",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "一人公司",
+          "OPC",
+          "创业",
+          "个人创业"
+        ],
+        "strong_signals": [
+          "付费",
+          "一人公司",
+          "OPC"
+        ],
+        "money_signals": [
+          "付费"
+        ],
+        "score": 21,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Postproxy Ads",
+        "url": "https://www.producthunt.com/products/postproxy",
+        "summary": "Boost posts and run ad campaigns via API or your agent Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-09 19:37",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent",
+          "API"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Onbox, a customer support agent you set up from Claude Code",
+        "url": "https://www.onbox.ing/en",
+        "summary": "HN 1 points / 0 comments",
+        "sources": [
+          "HackerNews-独立开发"
+        ],
+        "published": "2026-12-09 20:52",
+        "section": "一人公司",
+        "keywords": [
+          "Claude",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: BoxCop – Open-source local guardrails for AI coding agents on macOS",
+        "url": "https://github.com/LIT-Protocol/boxcop",
+        "summary": "HN 1 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-10 03:51",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
+        "url": "http://www.geekpark.net/news/375087",
+        "summary": "字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战 12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。 此次调整涉及信息平台和 AI 两大业务领域。信息平台业务方面，字节跳动将抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发",
+        "sources": [
+          "极客公园"
+        ],
+        "published": "2026-12-09 07:48",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "大模型",
+          "平台",
+          "抖音",
+          "TikTok"
+        ],
+        "strong_signals": [
+          "定价"
+        ],
+        "money_signals": [
+          "定价"
+        ],
+        "score": 14,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "字节组织巨震，一切都指向“在AI上必须要赢”",
+        "url": "https://36kr.com/p/4104383594759937?f=rss",
+        "summary": "文｜张雨忻 邓咏仪 编辑｜张雨忻 昨晚，字节完成了近几年来最大的一次组织架构调整，具体为： 设置「产品战略」部门，统筹信息平台的产品工作，由支颖负责，向梁汝波汇报。 其中，抖音产品团队和TikTok产品团队，分别向张利东和周受资汇报，虚线汇报支颖。张超负责番茄、短剧和头条业务，向支颖汇报。剪映CapCut团队转向支颖汇报。张楠转为管理顾问，参与公司管理与文化相关工作。 韩尚佑转为负责AI新业务孵化，向周畅汇报。 谭待负责创造力服务平台，",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "平台",
+          "抖音",
+          "TikTok"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "IBM与AWS成立联合转型团队，推动企业规模化部署认证AI代理并应对量子风险",
+        "url": "https://36kr.com/newsflashes/4105123594929671?f=rss",
+        "summary": "12月9日，IBM与亚马逊云科技（AWS）宣布成立IBM AWS Transformation Group（IATG）。该合作旨在结合IBM 咨询的行业专长与AWS的平台优势，帮助企业利用代理式AI重塑核心业务流程，同时为“后量子时代”构建安全基础。该团队整合了IBM认证的AI代理、核心系统现代化、面向受监管行业的AI驱动业务流程，以及由前置部署工程团队提供的IBM后量子密码学（PQC）服务。（界面）",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "平台",
+          "亚马逊"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+        "url": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html",
+        "summary": "一具身头部公司基模重磅交卷 作者丨 齐铖湧 编辑丨岑 峰 雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的新一代具身基础模型 Spirit v1.8。 然而，熟悉具身行业的小伙伴一眼就发现，这不是咱们熟悉的千寻智能嘛。 海外媒体报道截图 我们了解了一下来龙去脉，原因是千寻此次开源，选择了直接把全部权重推上 GitHub 开源仓库， 相关成果最早开始在海外学术社区及社交媒体平台引发关",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-09 17:34",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "开源",
+          "平台",
+          "社交"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "AI工具与产品": [
+      {
+        "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+        "url": "http://www.geekpark.net/news/375149",
+        "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」（GEEKPARK Innovation Festival，以下简称「IF」），在北京 798艺术区成功举办。 今年是 IF 的第 17 年，主题为「Revaluation 价值，另有答案」。过去四年，全球有 20 亿人开始使用 AI，但价值创造的扩散并没有同步发生。经验、技能与产品的定价正被 AI 重新改写。 IF 已经连续举办 17 年，这个舞台不仅见证了特斯拉",
+        "sources": [
+          "极客公园"
+        ],
+        "published": "2026-12-09 21:25",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI"
+        ],
+        "strong_signals": [
+          "定价"
+        ],
+        "money_signals": [
+          "定价"
+        ],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "奥迪未来几年将再裁员12500人；台积电、三星暂停部分中国客户的先进制程车规芯片项目；卢伟冰回应小米18定价：还在讨论，做不到4999元起",
+        "url": "https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html",
+        "summary": "要闻提示 1.奥迪又要大裁员：计划到2030年代初再裁掉12500人！员工怒斥“这是毁灭行动” 2.台积电、三星暂停部分中国客户的先进制程车规芯片项目 3.卢伟冰回应小米18定价：还在讨论，做不到4999元起 4.字节跳动组织调整，打造以产品技术驱动的职能型组织 5.原特斯拉高管孔艳双加入小米后职位确定，担任汽车销交服部零售运营部负责人 6.微软自曝：故意落后 OpenAI、Anthropic 模型 7.英伟达 RTX PRO 5500",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-09 13:59",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "芯片"
+        ],
+        "strong_signals": [
+          "定价"
+        ],
+        "money_signals": [
+          "定价"
+        ],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "agent-bridge",
+        "url": "https://www.producthunt.com/products/agent-bridge-3",
+        "summary": "A/B tests without the work. Your AI Experiment Engineer Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-营销",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-09 22:07",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Vevos",
+        "url": "https://www.producthunt.com/products/vevos-ai",
+        "summary": "Give your AI agents a playbook, and proof they followed it Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-09 23:33",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "跨境出海": [
+      {
+        "title": "J. Jill scales back store plans",
+        "url": "https://www.retaildive.com/news/jjill-scales-back-store-opening-plans-q3-earnings/876801/",
+        "summary": "The apparel retailer cut its full-year guidance as warm weather, fashion misses and higher returns hurt Q3 sales.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-10 01:29",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
+        "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
+        "summary": "The retailer's Q3 collectibles sales grew 47% compared to last year, but its video games category declined 42%.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-10 01:15",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Amazon’s same-day delivery with fresh groceries now available in 3,000-plus cities and towns",
+        "url": "https://www.retaildive.com/news/amazons-same-day-delivery-with-fresh-groceries-now-available-in-3000-plus/876813/",
+        "summary": "The company has added hundreds of new markets to the service over the past year, and also added a dedicated “Grocery” tab to its Amazon Shopping app and website.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-09 23:48",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "Amazon"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10
+    },
+    {
+      "source": "极客公园",
+      "ok": true,
+      "fetched": 30,
+      "kept": 7
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 7
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 11
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 50
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 25
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 35
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 45
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 16
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1453,
+      "kept": 3
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 3
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 1
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 4
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 7
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 1
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 5
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    }
+  ]
+}
