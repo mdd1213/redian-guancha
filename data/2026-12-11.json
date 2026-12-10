@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 07:45",
+  "window_hours": 24,
+  "stats": {
+    "raw": 307,
+    "deduped": 261,
+    "scored_in": 60,
+    "picked": 17
+  },
+  "sections": {
+    "一人公司": [
+      {
+        "title": "一个人加上AI，从做产品走到做生意｜「了不起的OPC」嘉宾金句",
+        "url": "https://36kr.com/p/4104846075037193?f=rss",
+        "summary": "11月27日，WISE2026商业之王「了不起的OPC」分会场在北京亦庄举行。23位嘉宾从各自的实践出发，分享了他们对个人创业、商业验证和协作方式的判断。 一人公司（OPC）受到关注，背后是创业顺序的变化。第一版产品可以更早交到用户手里，创始人也就能更早知道谁愿意用、谁愿意付费，再决定下一步投入多少、需要和谁合作。 公司的分工也在跟着变。创始人可以把精力放在自己最懂的业务上，借助AI和外部协作，把生产和交付组织起来。对熟悉某个行业的人来",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "一人公司",
+          "OPC",
+          "创业",
+          "个人创业"
+        ],
+        "strong_signals": [
+          "付费",
+          "一人公司",
+          "OPC"
+        ],
+        "money_signals": [
+          "付费"
+        ],
+        "score": 21,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "鸿蒙终端破亿，独立开发者和大厂都在寻找新机会",
+        "url": "https://www.leiphone.com/category/iot/ffWzXgbjIMGu49pZ.html",
+        "summary": "从小团队到大厂，再到更多合作伙伴，不同力量共同推动鸿蒙生态生长。 作者：王 亮 编辑：马广宇 12月5日，深圳湾 “春茧” 体育中心外，沿着滨海大道竖起的道旗和广场上的巨屏上出现了一个个手机里常见的 App图标，这是鸿蒙应用的标识。当晚，由中央广播电视总台与广东省人民政府联合主办的大型晚会2026《鸿蒙星光盛典》在“春茧”举办。主题是\"在一起，向未来\"。 盛典的背后是鸿蒙终端破亿的临界点。据华为披露，截至 12月2日，鸿蒙注册开发者超过",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-10 18:45",
+        "section": "一人公司",
+        "keywords": [
+          "开发者",
+          "独立开发",
+          "独立开发者",
+          "小团队"
+        ],
+        "strong_signals": [
+          "独立开发",
+          "标识"
+        ],
+        "money_signals": [],
+        "score": 12,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Bulx Sims, watch up to 1,024 AI agents react to an idea in the browser",
+        "url": "https://bulx.ai",
+        "summary": "HN 2 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-11 05:21",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: RuleCheck – does Claude Code follow your Claude.md and AGENTS.md?",
+        "url": "https://github.com/moelsaka01/rulecheck",
+        "summary": "HN 2 points / 1 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-11 02:55",
+        "section": "一人公司",
+        "keywords": [
+          "Claude",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "其他": [
+      {
+        "title": "好技术人人可享！比亚迪天神之眼坚持软件标配，不搞订阅收费",
+        "url": "https://www.leiphone.com/category/industrynews/t6rD5Q9xO6CfjzXA.html",
+        "summary": "智能驾驶赛道竞争日趋激烈，软件订阅、功能付费解锁已经成为不少车企的商业化选择。在这样的行业背景下，比亚迪天神之眼坚持普惠路线，持续受到市场和消费者的广泛关注。 近期行业围绕智能驾驶的讨论持续升温，不少用户关心比亚迪天神之眼的相关政策。比亚迪品牌及公关处副总经理通过其个人微博对外同步了相关信息：目前比亚迪搭载辅助驾驶的车型保有量已经突破419万台，规模体量位居行业前列。 据其介绍，天神之眼A、天神之眼B、天神之眼C对应的软件与功能，均为随",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-10 11:34",
+        "section": "其他",
+        "keywords": [],
+        "strong_signals": [
+          "付费",
+          "订阅"
+        ],
+        "money_signals": [
+          "付费",
+          "订阅"
+        ],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "AI工具与产品": [
+      {
+        "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
+        "url": "http://www.geekpark.net/news/375204",
+        "summary": "作者｜Moonshot 编辑｜郑玄 现在，生成一段 15 秒的 AI 视频，最低只要 1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新",
+        "sources": [
+          "极客公园"
+        ],
+        "published": "2026-12-10 15:23",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "多模态",
+          "API"
+        ],
+        "strong_signals": [
+          "会员"
+        ],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Dotmail by OpenAI",
+        "url": "https://www.producthunt.com/products/openai",
+        "summary": "Give your ChatGPT agent its own email address Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率"
+        ],
+        "published": "2026-12-10 23:18",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "GPT",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "agent-bridge",
+        "url": "https://www.producthunt.com/products/agent-bridge-3",
+        "summary": "A/B tests without the work. Your AI Experiment Engineer Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-营销",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-10 12:25",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Vevos",
+        "url": "https://www.producthunt.com/products/vevos-ai",
+        "summary": "Give your AI agents a playbook, and proof they followed it Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-10 18:50",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？",
+        "url": "https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html",
+        "summary": "今年前11个月，车市已投放1130款新车，平均每天3.4款。 作者 | 王瑞昊 编辑 | 张 贤 据雷峰网对懂车帝App新车上市日历的统计，今年7月至11月，国内共有500款车型上市，涵盖全新车型、改款、换代及新增版本，平均每月100款，其中，11月上新136款。加上上半年的630款，前11个月累计投放新车1130款，相当于平均每天约3.4款。 但在市场端，却是另外一番景象。 据乘联分会初步统计，今年前11个月，全国乘用车市场累计零售1",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-10 21:54",
+        "section": "内容变现",
+        "keywords": [
+          "投放"
+        ],
+        "strong_signals": [
+          "降价"
+        ],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "AI进工厂，为什么赢家反而可能是“最传统”的制造企业？",
+        "url": "https://36kr.com/p/4105835986667268?f=rss",
+        "summary": "从进博会的分享台、数贸会的直播间、到上市公司CXO的接待室、工厂产线和品控车间——2026年，玳能科技研发总监吴樯在无数个这样的场景间切换，团队每周都有工程师在不同的城市奔忙，和工厂一线师傅讨论“油污算不算缺陷”“氧化色差怎么分级”“震动和光照干扰怎么排除”，听企业老板对AI的焦虑与需求，与同行和客户分享对新技术的理解和实践。 在玳能科技这样一家严谨安静的制造企业里，这个团队的活跃乍看起来显得有些特别。实际上，这在某种程度上更像是玳能过",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "直播"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Bybit计划于2027年第三季度末前完成平台抗量子密码迁移，优先加强冷钱包保护",
+        "url": "https://36kr.com/newsflashes/4107021147424256?f=rss",
+        "summary": "12月10日，Bybit发布抗量子安全初步行动计划，提出分阶段升级平台加密基础设施，重点加强冷钱包保护，并提高数字资产托管系统应对未来量子计算威胁的能力。Bybit表示，目前尚无确凿证据表明，比特币、以太坊等主要区块链使用的签名加密机制已被攻破，但量子计算和AI辅助密码学研究的发展，使行业有必要提前准备。按照计划，Bybit将于2027年第一季度启动关键通信链路的抗量子密码部署，并争取在第三季度末前完成平台层面的迁移。（界面）",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "平台"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "AI Search Console by Writesonic",
+        "url": "https://www.producthunt.com/products/writesonic-2",
+        "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-10 23:30",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "跨境出海": [
+      {
+        "title": "Lowe’s to sell appliances on Walmart’s marketplace",
+        "url": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
+        "summary": "The move is part of what the home improvement retailer calls “fulfillment as a service,” which executives believe can provide an additional revenue stream.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-11 01:29",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "marketplace",
+          "retail",
+          "fulfillment"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问",
+        "url": "https://36kr.com/newsflashes/4107003052820232?f=rss",
+        "summary": "36氪获悉，就商务部消息，12月9日，欧盟委员会发布“多元化欧盟”一揽子方案，涉及多元化工具、快速执法和威慑工具、加强贸易防御等内容，请问商务部对此有何评论？中方注意到有关情况。欧方发布的方案以增强经济安全、实现供应多元化为由，提出多项经贸限制工具，将干扰正常贸易投资秩序，破坏公平竞争，并影响国际产业链供应链稳定。中方始终认为，相互依赖不是风险，利益交融不是威胁，脱钩断链只会损人不利己。“去风险、降依赖”不能提升竞争力，更不能成为保护主",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "跨境出海",
+        "keywords": [
+          "工具",
+          "供应链"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Costco’s slowing membership growth puts a damper on earnings",
+        "url": "https://www.modernretail.co/operations/costcos-slowing-membership-growth-puts-a-damper-on-earnings/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "summary": "The wholesale retailer’s operating margin dipped to 3.85% in the first quarter ending Nov. 22, down from 3.99% in the prior quarter. Analysts say decelerating membership growth could be contributing to the lower operatin",
+        "sources": [
+          "ModernRetail"
+        ],
+        "published": "2026-12-11 06:17",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Meta Lab opens Mall of America experience",
+        "url": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/",
+        "summary": "The boutique kiosk features Meta’s full lineup of AI glasses, and adds to the tech company’s retail presence.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-11 02:03",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 8
+    },
+    {
+      "source": "极客公园",
+      "ok": true,
+      "fetched": 30,
+      "kept": 6
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 8
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 17
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 49
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 28
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 33
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 40
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 10
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1457,
+      "kept": 4
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 5
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 2
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 2
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 7
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 6
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 2
+    }
+  ]
+}
