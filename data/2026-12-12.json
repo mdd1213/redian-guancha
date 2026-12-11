@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 07:32",
+  "window_hours": 24,
+  "stats": {
+    "raw": 245,
+    "deduped": 218,
+    "scored_in": 44,
+    "picked": 15
+  },
+  "sections": {
+    "内容变现": [
+      {
+        "title": "羊年贺岁装帧册首次线上发行，支付宝上可预约",
+        "url": "https://www.leiphone.com/category/industrynews/dEwYMUs9gWDZEPry.html",
+        "summary": "想收藏2027年贺岁纪念币、纪念钞的朋友，今年可以在支付宝上预约购买了！ 2027年贺岁普通纪念币纪念钞装帧册将于12月22日开启线上预约。用户打开支付宝，搜索「中钞货币文化」或「贺岁装帧册」，进入中钞货币文化小程序，即可参与。支付宝可预约总量100万册，为此次可预约数量最多的官方渠道。即日起，用户还可订阅活动提醒，及时获取预约开启通知。 （先订阅，12月22日起可上支付宝预约羊年贺岁装帧册） 据了解，每册羊年贺岁装帧册由一枚羊年纪念币",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-11 21:19",
+        "section": "内容变现",
+        "keywords": [
+          "小程序"
+        ],
+        "strong_signals": [
+          "订阅",
+          "定价"
+        ],
+        "money_signals": [
+          "定价",
+          "订阅"
+        ],
+        "score": 13,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "TikTok Shop黑五成绩单：美国同比增长84%，欧洲翻倍",
+        "url": "https://36kr.com/newsflashes/4107777903560200?f=rss",
+        "summary": "36氪获悉，TikTok Shop黑五战报出炉。大促期间，美国商家销售额年同比增长84%，直播销售额同比增长超255%；欧洲13国跨境POP业务较大促前增长106%。从黑五到网一的四天里，超过1000万美国消费者在TikTok Shop购物，中国品牌表现活跃。欧洲方面，欧盟四国（德国、法国、意大利和西班牙）销售额较促前增长107%，其中德国增超125%。",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "直播",
+          "TikTok"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "AI Search Console by Writesonic",
+        "url": "https://www.producthunt.com/products/writesonic-2",
+        "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-11 21:49",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Wellows 2.0",
+        "url": "https://www.producthunt.com/products/wellows-3",
+        "summary": "Get cited in ChatGPT and Google AI, and stay cited Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-11 19:42",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "其他": [
+      {
+        "title": "中国证监会严肃查处晶华微财务造假案件",
+        "url": "https://36kr.com/newsflashes/4107796531906057?f=rss",
+        "summary": "36氪获悉，近日，中国证监会对杭州晶华微电子股份有限公司（简称晶华微）财务造假案件作出行政处罚事先告知。经查，晶华微2022年相关披露文件虚增收入和利润，涉嫌欺诈发行、定期报告信息披露违法违规等。中国证监会拟对上市公司罚款1.1亿元，对5名责任人员合计罚款4200万元并采取3-10年证券市场禁入措施。晶华微涉嫌触及重大违法强制退市情形，上交所将依法启动退市程序。中国证监会已冻结晶华微募集资金相关账户。对可能涉及的犯罪线索，中国证监会将坚",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "其他",
+        "keywords": [],
+        "strong_signals": [
+          "处罚",
+          "罚款"
+        ],
+        "money_signals": [],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "AI工具与产品": [
+      {
+        "title": "Dotmail by OpenAI",
+        "url": "https://www.producthunt.com/products/openai",
+        "summary": "Give your ChatGPT agent its own email address Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率"
+        ],
+        "published": "2026-12-11 21:51",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "GPT",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "大模型公司，开始重金雇人省钱",
+        "url": "https://36kr.com/p/4107566854227463?f=rss",
+        "summary": "智能涌现 文｜赵芮 编辑｜张雨忻 求中得上 今年秋招，一直在Infra方向实习的李亦鑫（化名）几乎没为找工作发愁。 李亦鑫是国内Top2院校的研究生，一直在算力资源管理、集群调度等方向实习，也就是“如何提高算力的利用效率”。7月底开始面试，8月就拿到了满意的Offer。这期间，他投了十几家公司，Infra独角兽、大模型公司、大厂等几乎都在顺利推进。 最终，一家大模型公司率先先开出百万年薪的总包。由于这家公司能让他接触到更多算力资源，他果",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "大模型",
+          "算力",
+          "训练"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+        "url": "https://www.qbitai.com/2026/12/516571.html",
+        "summary": "SenseNova Realita",
+        "sources": [
+          "量子位"
+        ],
+        "published": "2026-12-11 21:53",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "直播"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
+        "url": "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html",
+        "summary": "中国开源模型强到让对手警惕了么？ 作者丨高允毅 编辑丨岑 峰 开源 AI 圈 “自由下载”的时代，可能要在美国画上句号了。 12月9日，美国国会提出一份议案《TRACE 法案》，以后在 Hugging Face、GitHub 这类平台下载“某些”开源 AI 模型，都要搞“实名制”了，如果违规，个人最高罚一万美元；平台把关不严，单次最高罚五万美元。 在这份题案里，“受中国政府支持的黑客” 被列为主要防范威胁，中国研发的多款顶尖开源模型，也",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-11 18:38",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "开源模型",
+          "开源",
+          "开发者",
+          "平台"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "Show HN: Epicenter – Agent skills that stop AI from building everything",
+        "url": "https://github.com/kakiadev/epicenter",
+        "summary": "HN 1 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-12 02:06",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Altertable.ai",
+        "url": "https://www.producthunt.com/products/altertable",
+        "summary": "The agentic platform that puts your company data to work Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-11 23:26",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Hronika",
+        "url": "https://www.producthunt.com/products/hronika",
+        "summary": "Version control for AI agents Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-11 23:23",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Trigger.dev: Agent observability",
+        "url": "https://www.producthunt.com/products/trigger-dev",
+        "summary": "See why your AI agent runs fail, then fix and replay them Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-11 20:02",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "跨境出海": [
+      {
+        "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+        "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/",
+        "summary": "Multiple new brands and retailers have flocked to the app this year, including Sephora, Birkenstock and Stanley 1913.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-11 23:53",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "TikTok",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "L.L. Bean exits Japan and Vera Bradley raises outlook",
+        "url": "https://www.retaildive.com/news/ll-bean-exits-japan-and-vera-bradley-raises-outlook/877020/",
+        "summary": "The apparel retailer is closing its stores and website across the country by early next year. Meanwhile, Vera Bradley is “pleased with the progress” it has made on its turnaround.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-11 23:23",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10
+    },
+    {
+      "source": "极客公园",
+      "ok": true,
+      "fetched": 30,
+      "kept": 3
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 6
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 18
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 37
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 12
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 30
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 28
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 6
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1459,
+      "kept": 2
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 1
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 7
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 6
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 5
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    }
+  ]
+}
