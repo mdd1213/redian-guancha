@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 07:26",
+  "window_hours": 24,
+  "stats": {
+    "raw": 223,
+    "deduped": 193,
+    "scored_in": 45,
+    "picked": 13
+  },
+  "sections": {
+    "其他": [
+      {
+        "title": "如何看待可穿戴设备给出的健康建议？",
+        "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+        "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+        "sources": [
+          "少数派"
+        ],
+        "published": "2026-12-12 15:53",
+        "section": "其他",
+        "keywords": [],
+        "strong_signals": [
+          "订阅",
+          "会员"
+        ],
+        "money_signals": [
+          "订阅"
+        ],
+        "score": 12,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "AI工具与产品": [
+      {
+        "title": "GPT-6.3 Astra",
+        "url": "https://www.producthunt.com/products/openai",
+        "summary": "OpenAI's new flagship that sees, hears and works for hours Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-12 23:19",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "为徐直军：明后年华为终端可能遇到暂时困难",
+        "url": "https://36kr.com/newsflashes/4108905168914185?f=rss",
+        "summary": "华为轮值董事长徐直军日前表示，由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难，华为的应对策略是把AI与终端结合起来，打造精品，让鸿蒙终端的智能化竞争力、智能化体验领先。（财联社）",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI"
+        ],
+        "strong_signals": [
+          "涨价"
+        ],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Roma",
+        "url": "https://www.producthunt.com/products/roma-2",
+        "summary": "The to-do list for your AI agents Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率"
+        ],
+        "published": "2026-12-12 22:01",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Weaver",
+        "url": "https://www.producthunt.com/products/weaver-5",
+        "summary": "Your proactive AI agent for email and message Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率"
+        ],
+        "published": "2026-12-12 23:23",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉",
+        "url": "https://36kr.com/newsflashes/4108754519312129?f=rss",
+        "summary": "当地时间12月11日，OpenAI发布GPT-6.3 Astra。OpenAI CEO山姆·奥特曼（Sam Altman）在社交平台X上表示：“请原谅我们上一款模型的表现。我们真的回来了。” 距离OpenAI上一次发布GPT-6.2 Astra和Sol，仅过去24天。对于此次两代模型发布时间间隔较短，OpenAI否认是因为GPT-6.2市场反响平淡而赶着推出新模型。（澎湃新闻）",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT",
+          "平台",
+          "社交"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "AI Search Console by Writesonic",
+        "url": "https://www.producthunt.com/products/writesonic-2",
+        "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-12 16:46",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Postatron",
+        "url": "https://www.producthunt.com/products/postatron",
+        "summary": "Let your AI agent run your social media on 8 platforms Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-12 16:46",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Encoded Brands",
+        "url": "https://www.producthunt.com/products/encoded-brands",
+        "summary": "A single file that keeps any AI or agent on-brand. Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-12 12:50",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "Show HN: A slow SIM game built as an MCP with AI agent as client",
+        "url": "https://eremoterra.com/",
+        "summary": "HN 3 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-13 07:04",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "SidePulse",
+        "url": "https://www.producthunt.com/products/sidepulse",
+        "summary": "Your AI agents’ status, glowing in your MacBook’s SD slot Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-12 23:07",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Altertable.ai",
+        "url": "https://www.producthunt.com/products/altertable",
+        "summary": "The agentic platform that puts your company data to work Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-12 22:55",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Hronika",
+        "url": "https://www.producthunt.com/products/hronika",
+        "summary": "Version control for AI agents Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-12 22:55",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4
+    },
+    {
+      "source": "极客公园",
+      "ok": true,
+      "fetched": 30,
+      "kept": 1
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 2
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 37
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 22
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 37
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 31
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 4
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1459,
+      "kept": 0
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 1
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 2
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 0
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 6
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    }
+  ]
+}
