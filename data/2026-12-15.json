@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15 07:43",
+  "window_hours": 24,
+  "stats": {
+    "raw": 305,
+    "deduped": 267,
+    "scored_in": 58,
+    "picked": 15
+  },
+  "sections": {
+    "AI工具与产品": [
+      {
+        "title": "GPT-6.3 冲击波，又让这几个行业开始震颤了",
+        "url": "http://www.geekpark.net/news/375371",
+        "summary": "作者｜桦林舞王 编辑｜靖宇 只花 1.75 美元，等上 10 分 13 秒，你就能得到一只解剖结构完整、表面肌理细腻的 3D 霸王龙。 这是 12 月 11 日，OpenAI 发布旗舰模型 GPT-6.3 Astra 后，开发者社区里最出圈的一组实测。 同样的提示词、同样在 xhigh 档位下，竞争对手 Claude Fable 5.2 足足跑了 1 小时 45 分钟，消耗 1469 万 token，账单高达 19.70 美元。GPT-",
+        "sources": [
+          "极客公园",
+          "ProductHunt-AI",
+          "ProductHunt-效率",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-14 23:14",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "GPT",
+          "Claude",
+          "开发者",
+          "提示词"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 15,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌",
+        "url": "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html",
+        "summary": "要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小时做AI视频，月入10万元，副业远超主业 7.业内人士称魅族手机用 Flyme 系统一直需要交钱 8.苹果首款产品Apple-1电脑将被",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-14 14:41",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "GPT",
+          "副业"
+        ],
+        "strong_signals": [
+          "降价",
+          "副业"
+        ],
+        "money_signals": [
+          "副业"
+        ],
+        "score": 14,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "OpenAI计划在得克萨斯州新建数据中心项目",
+        "url": "https://36kr.com/newsflashes/4112217895667461?f=rss",
+        "summary": "12月14日，据报道，OpenAI计划在得克萨斯州投资数十亿美元建设一个新的数据中心项目，其中包括至少两座新建数据中心。该项目代号为“Primrose 项目”（Project Primrose），选址位于得克萨斯州伊斯特兰县，占地3500英亩。项目计划建设至少两座数据中心，每座投资至少40亿美元。报道称，当地官员将于周一进行投票，决定是否给予这些数据中心为期10年的房产税豁免；作为交换，开发方需向该县支付费用，即每座设施每年支付600万",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI"
+        ],
+        "strong_signals": [
+          "付费"
+        ],
+        "money_signals": [
+          "付费"
+        ],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Google Antigravity v2.39.0",
+        "url": "https://www.producthunt.com/products/google-antigravity",
+        "summary": "Fork conversations and bring your own Gemini API key Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-14 23:34",
+        "section": "AI工具与产品",
+        "keywords": [
+          "Gemini",
+          "API"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "跨境出海": [
+      {
+        "title": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
+        "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss",
+        "summary": "Get the latest updates on how Amazon supports small businesses, creates jobs, sets up sustainability initiatives, and develops educational programs near AWS data centers.",
+        "sources": [
+          "Amazon官方"
+        ],
+        "published": "2026-12-15 03:47",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "Amazon"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "NRF increases focus on agentic commerce public policy",
+        "url": "https://www.retaildive.com/news/nrf-increases-focus-agentic-commerce-public-policy/877218/",
+        "summary": "The trade organization created a new initiative to convene retail executives on the topic and develop public policy recommendations.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-15 00:53",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "Agent",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "How to watch the ROSALÍA LUX TOUR concert film, coming to Amazon Music and Prime Video December 24",
+        "url": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video?utm_source=rss",
+        "summary": "The concert film, captured at her sold-out Miami show, arrives this holiday season on Amazon Music, Prime Video, and Twitch.",
+        "sources": [
+          "Amazon官方"
+        ],
+        "published": "2026-12-14 19:55",
+        "section": "跨境出海",
+        "keywords": [
+          "Amazon"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Stitch Fix gains from weight-loss boom, but is it enough?",
+        "url": "https://www.retaildive.com/news/stitch-fix-gains-sales-glp-1-weight-loss-boom/877077/",
+        "summary": "CEO Matt Baer thinks the retailer is taking an outsize share of apparel sales driven by GLP-1 use. “We believe Stitch Fix was built for this moment.”",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-15 00:12",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "pagent",
+        "url": "https://www.producthunt.com/products/pagent",
+        "summary": "A/B tests without the work. Your AI Experiment Engineer Discussion | Link",
+        "sources": [
+          "ProductHunt-营销",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-14 15:24",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Pictory",
+        "url": "https://www.producthunt.com/products/pictory",
+        "summary": "Make complete videos in Pictory, Claude, or ChatGPT Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-14 21:02",
+        "section": "内容变现",
+        "keywords": [
+          "GPT",
+          "Claude"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Wellows 2.0",
+        "url": "https://www.producthunt.com/products/wellows-3",
+        "summary": "Get cited in ChatGPT and Google AI, and stay cited Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-14 21:02",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "AdLab AI",
+        "url": "https://www.producthunt.com/products/adlab-ai",
+        "summary": "The ad tracker you run from Claude or ChatGPT Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-14 15:24",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT",
+          "Claude"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "Show HN: N-fold, an MCP group chat for AI agents",
+        "url": "https://nfoldai.com",
+        "summary": "HN 2 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-15 06:02",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Monid: Free Social API",
+        "url": "https://www.producthunt.com/products/monid",
+        "summary": "Scrape TikTok, YouTube, Reddit for free. Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-14 23:41",
+        "section": "一人公司",
+        "keywords": [
+          "API",
+          "TikTok"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Hronika",
+        "url": "https://www.producthunt.com/products/hronika",
+        "summary": "Version control for AI agents Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-14 19:45",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10
+    },
+    {
+      "source": "极客公园",
+      "ok": true,
+      "fetched": 30,
+      "kept": 6
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 13
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 11
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 47
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 31
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 41
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 38
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 5
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1464,
+      "kept": 5
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 2
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 1
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 4
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 6
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 2
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 7
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
+    }
+  ]
+}
