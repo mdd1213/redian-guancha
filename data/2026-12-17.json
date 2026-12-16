@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17 06:58",
+  "window_hours": 24,
+  "stats": {
+    "raw": 271,
+    "deduped": 232,
+    "scored_in": 55,
+    "picked": 18
+  },
+  "sections": {
+    "AI工具与产品": [
+      {
+        "title": "太激进了！深圳某公司宣布全面转型AI：全员协商解除劳动关系；国行Apple智能正式上线；充电宝登机新规征求意见：仅有3C认证或不能登机",
+        "url": "https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html",
+        "summary": "要闻提示 1.深圳某公司宣布全面转型AI：全员协商解除劳动关系！网友：太激进了 2.苹果Apple智能中国上线，CEO特努斯回应：很高兴把首批核心功能带给中国用户 3.充电宝登机新规征求意见：明年仅有3C认证或不能登机 4.红果短剧试推“付费免广告”：优惠价1.9元1天 5.DeepSeek近15天内5次故障，网友：能不能支棱起来 6.宇树科技：拟使用不超35亿元闲置募集资金进行现金管理 7.存储涨价波及手持云台！影石Luna系列正式涨",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-16 13:57",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "芯片",
+          "亚马逊"
+        ],
+        "strong_signals": [
+          "付费",
+          "涨价",
+          "新规"
+        ],
+        "money_signals": [
+          "付费"
+        ],
+        "score": 17,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "有关后量子加密，你值得了解的这些事",
+        "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+        "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+        "sources": [
+          "少数派"
+        ],
+        "published": "2026-12-16 15:23",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI"
+        ],
+        "strong_signals": [
+          "订阅",
+          "会员"
+        ],
+        "money_signals": [
+          "订阅"
+        ],
+        "score": 13,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "美团医药健康服务超8000万家庭，同比增长20%",
+        "url": "https://www.leiphone.com/category/industrynews/lORzNdBAX1hY3RSX.html",
+        "summary": "近日，美团医药健康披露了最新业务进展。截至今年11月底，其建档家庭已突破8000万户，同比增长20%，相当于每六户中国家庭中就有一户在使用美团的医药健康服务。同期，会员产品“家庭健康卡”付费用户破300万；今年4月上线的AI助手“小团健康管家”，在未做推广的情况下月活用户破1500万。从24小时看病买药向家庭健康管理延伸，美团医药健康正加速拓宽业务边界。",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-16 17:52",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI"
+        ],
+        "strong_signals": [
+          "付费",
+          "会员"
+        ],
+        "money_signals": [
+          "付费"
+        ],
+        "score": 12,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "对话开源社区魔搭：不止做中国的Hugging Face",
+        "url": "https://36kr.com/p/4113532254570243?f=rss",
+        "summary": "12月12日，2026魔搭开发者大会在上海徐汇西岸艺术中心举办。来自全球30多个国家的6000+开发者报名，Qwen、MiniMax、Google、AMD、Intel、ComfyUI等模型厂商和科技公司同在现场。 大会围绕基础模型、多模态视觉、AI产品创新和行业应用展开了近50场技术分享。此外，大会还设置了动手工作坊和50多个项目展台。开发者可现场实践，并在开放麦环节交流开发经验。 魔搭（ModelScope）是一个AI开源社区，由阿里",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "多模态",
+          "训练",
+          "开源",
+          "开发者",
+          "工具",
+          "个人开发者"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "其他": [
+      {
+        "title": "ST能特：收到证监会行政处罚事先告知书",
+        "url": "https://36kr.com/newsflashes/4114888527103491?f=rss",
+        "summary": "36氪获悉，ST能特公告，公司收到证监会湖北监管局《行政处罚事先告知书》，因涉嫌信息披露违法违规，公司及相关责任人被罚。经查明，公司塑料贸易业务存在虚构情形，导致2021年至2025年三季报各期虚增收入，其中2024年年报虚增收入20.19亿元。湖北证监局拟对公司责令改正，给予警告，并罚款1000万元，对邓海雄等多名责任人给予警告并处罚款，同时对邓海雄采取10年证券市场禁入措施。公司判断触及其他风险警示情形，但未触及重大违法强制退市情形",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "其他",
+        "keywords": [],
+        "strong_signals": [
+          "处罚",
+          "罚款"
+        ],
+        "money_signals": [],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "今天国际：实控人邵健伟犯行贿罪获刑四年五个月",
+        "url": "https://36kr.com/newsflashes/4114887999342336?f=rss",
+        "summary": "36氪获悉，今天国际公告，公司实控人邵健伟因犯行贿罪被判处有期徒刑四年五个月，并处罚金100万元。邵健伟自2023年4月后未在公司任职，该判决不影响公司正常运作，目前公司生产经营秩序正常。",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "其他",
+        "keywords": [],
+        "strong_signals": [
+          "处罚"
+        ],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
+        "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+        "summary": "原生多模态的强大，从 “看到什么”，进化到 “还原发生了什么”。 作者丨高允毅 编辑丨岑 峰 这两天，GPT-6.3 Astra 的各类实测在全网刷屏，其中流量最高的“ AI 还原碎纸机碎片”的实验，有 2420 万播放量。 做实验的博主叫 Thijs Simonian，斯坦福计算机系毕业，曾在 OpenAI 机器人部门任职，主导过不少出圈的 AI 物理交互实验，是一个技术流。 他准备了四份完全不同的文件，一张金毛犬照片、一张美国社会安",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-16 19:39",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT",
+          "多模态",
+          "流量",
+          "博主"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "returnmd",
+        "url": "https://www.producthunt.com/products/returnmd/launches/returnmd",
+        "summary": "See which AI agents visit your website & serve them markdown Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-16 19:01",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Tickabee",
+        "url": "https://www.producthunt.com/products/tickabee",
+        "summary": "Schedule social media inside ChatGPT and Claude Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-16 17:06",
+        "section": "内容变现",
+        "keywords": [
+          "GPT",
+          "Claude"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "AI Search Console by Writesonic",
+        "url": "https://www.producthunt.com/products/writesonic-2",
+        "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-16 07:02",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "跨境出海": [
+      {
+        "title": "Amazon in the community: Service, community, and commitment at HQ2",
+        "url": "https://www.aboutamazon.com/news/community/amazon-arlington-virginia-news?utm_source=rss",
+        "summary": "Learn how we invest in the community, help power the local economy, and support our employees in the National Capital Region.",
+        "sources": [
+          "Amazon官方"
+        ],
+        "published": "2026-12-17 01:44",
+        "section": "跨境出海",
+        "keywords": [
+          "API",
+          "Amazon"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Amazon tests robots in Texas that can assist delivery drivers",
+        "url": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/",
+        "summary": "The technology remains in an early development phase, the company cautioned, but added that it could improve safety for delivery associates.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-17 03:05",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "Amazon"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Walmart completes over 25 rapid store remodels",
+        "url": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/",
+        "summary": "The company's quick-turn remodel pilot for Neighborhood Markets, which features LED lighting and expanded aisles, was first announced in March.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-17 00:37",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "API"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Echo Show 16 starts shipping today. Here’s how to make it yours.",
+        "url": "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features?utm_source=rss",
+        "summary": "From setup to a home screen built around your family, here’s how to get the most out of our most advanced, versatile smart display yet.",
+        "sources": [
+          "Amazon官方"
+        ],
+        "published": "2026-12-16 22:07",
+        "section": "跨境出海",
+        "keywords": [],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "Krisp Voice Isolation API",
+        "url": "https://www.producthunt.com/products/krisp",
+        "summary": "Voice Isolation API for Voice AI Agents Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-16 22:42",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent",
+          "API"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac",
+        "url": "https://heytracy.dev/",
+        "summary": "HN 1 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-17 06:17",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Track what all your AI agents did in one feed",
+        "url": "https://www.monologue.events/",
+        "summary": "HN 2 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-17 02:51",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Nemotron 3.5 Decision",
+        "url": "https://www.producthunt.com/products/nvidia",
+        "summary": "Intelligent Decision-Making for AI Agents Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-16 22:54",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 8
+    },
+    {
+      "source": "极客公园",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 5
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 17
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 44
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 13
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 35
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 37
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 13
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1472,
+      "kept": 2
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 4
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 1
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 7
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 5
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 1
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 2
+    }
+  ]
+}
