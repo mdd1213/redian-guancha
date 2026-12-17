@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18 06:56",
+  "window_hours": 24,
+  "stats": {
+    "raw": 293,
+    "deduped": 254,
+    "scored_in": 49,
+    "picked": 16
+  },
+  "sections": {
+    "AI工具与产品": [
+      {
+        "title": "HappyWan上线一周，阿里MaaS ARR突破300亿元",
+        "url": "https://www.leiphone.com/category/industrynews/gKIBgb1VhqqeBW8c.html",
+        "summary": "12月17日消息，记者获悉，在新模型HappyWan的推动下，阿里巴巴MaaS ARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标（至2027年3月底）。HappyWan上线后迅速爆火，阿里视频模型单日收入一周时间暴增250%。 HappyWan正在改变视频模型市场格局。凭借行业SOTA水平的视频生成能力和具有竞争力的定价，HappyWan迅速吸引了大批企业客户。部分企业已开始削减对其他头部视频模型的采",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-17 14:18",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "API"
+        ],
+        "strong_signals": [
+          "定价"
+        ],
+        "money_signals": [
+          "定价"
+        ],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+        "url": "https://www.qbitai.com/2026/12/517805.html",
+        "summary": "国产算力生态迎来新变量",
+        "sources": [
+          "量子位"
+        ],
+        "published": "2026-12-17 18:54",
+        "section": "AI工具与产品",
+        "keywords": [
+          "大模型",
+          "算力",
+          "芯片",
+          "推理",
+          "开源"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Gemini Live 1 & Gemini Live Duplex 1",
+        "url": "https://www.producthunt.com/products/google",
+        "summary": "Real-time AI that sees, listens and speaks simultaneously Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-17 21:10",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Gemini"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "AIDesigner Desktop",
+        "url": "https://www.producthunt.com/products/aidesigner",
+        "summary": "A design canvas your AI agents can work on Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-17 21:40",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "跨境出海": [
+      {
+        "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
+        "url": "https://www.modernretail.co/sponsored/unpacked-the-cart-abandonment-crisis-and-how-agentic-commerce-helps-solve-it/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "summary": "This Unpacked guide, sponsored by Swap, examines the persistent challenge of cart abandonment, the friction points that cause shoppers to leave purchases unfinished and how agentic commerce offers a solution that could m",
+        "sources": [
+          "ModernRetail"
+        ],
+        "published": "2026-12-18 04:08",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "Agent",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+        "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+        "summary": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
+        "sources": [
+          "RetailDive"
+        ],
+        "published": "2026-12-18 01:13",
+        "section": "跨境出海",
+        "keywords": [
+          "AI",
+          "Amazon",
+          "retail"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Still shopping? Find last-minute gifts on Amazon for everyone on your list",
+        "url": "https://www.aboutamazon.com/news/retail/last-minute-christmas-gifts-amazon-2026?utm_source=rss",
+        "summary": "From gifts for her to stocking stuffers, find something for everyone you’re celebrating, plus Amazon e-gift cards that arrive in minutes.",
+        "sources": [
+          "Amazon官方"
+        ],
+        "published": "2026-12-17 23:00",
+        "section": "跨境出海",
+        "keywords": [
+          "Amazon"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Shop deals up to 45% off December 19 and 20 during Amazon’s Super Saturday and Sunday",
+        "url": "https://www.aboutamazon.com/news/retail/amazon-super-saturday-2026-holiday-deals?utm_source=rss",
+        "summary": "Save up to 50% on electronics and up to 40% on premium items during Super Saturday and Super Sunday, with gifts that arrive in time for Christmas.",
+        "sources": [
+          "Amazon官方"
+        ],
+        "published": "2026-12-17 23:00",
+        "section": "跨境出海",
+        "keywords": [
+          "Amazon"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "民航局回应充电宝新规，我们的充电宝还能上飞机吗？| 附选购攻略",
+        "url": "https://www.ifanr.com/1702117?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "归根结底，都是前人把路走窄了 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "sources": [
+          "爱范儿"
+        ],
+        "published": "2026-12-17 10:34",
+        "section": "内容变现",
+        "keywords": [
+          "公众号"
+        ],
+        "strong_signals": [
+          "新规"
+        ],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "“芝麻找客”首批接入千问办公，为中小企业增加获客途径",
+        "url": "https://www.leiphone.com/category/industrynews/7ABgxe0PQ0dA9bRt.html",
+        "summary": "近日，千问办公首批入驻应用正式官宣，蚂蚁集团旗下芝麻企业信用的toB智能拓客产品“芝麻找客”位列其中。此前，“芝麻找客”完成新一轮产品升级——基于海量企业信用数据、由AI驱动，为中小企业提供从寻找潜在客户到赢得订单全链路助力，把AI拓客能力直接带入中小企业的日常，专注服务中小企业订单增长场景。 目前，中小企业用户打开千问办公，在应用市场搜索“芝麻找客”即可使用。描述想要开拓的客户特征后，系统自动生成画像、候选名单及分析报告，帮助销售提前",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-17 17:11",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "工具",
+          "电商",
+          "获客"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "阿里速卖通Brand+入选联合国报告",
+        "url": "https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html",
+        "summary": "阿里巴巴旗下跨境电商平台速卖通的“Brand+品牌出海计划”，日前入选联合国《2026中国上市公司全球化发展报告》。报告指出，速卖通Brand+的成功实践为中国企业高质量出海提供了重要启示：跨境出海进入品牌化、高质量发展的新阶段，速卖通已经从单纯的销售渠道向品牌成长基础设施跃迁。 （速卖通Brand+被写进联合国报告） 2025年9月，速卖通启动Brand+超级品牌出海计划，提供全链路、一体化解决方案，打造品牌出海全新主场，帮助中国品牌",
+        "sources": [
+          "雷锋网"
+        ],
+        "published": "2026-12-17 11:39",
+        "section": "内容变现",
+        "keywords": [
+          "平台",
+          "电商",
+          "达人",
+          "跨境电商"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "DFIRST",
+        "url": "https://www.producthunt.com/products/dfirst",
+        "summary": "One shared Claude Code agent for marketing teams Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-17 21:19",
+        "section": "内容变现",
+        "keywords": [
+          "Claude",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "Krisp Voice Isolation API",
+        "url": "https://www.producthunt.com/products/krisp",
+        "summary": "Voice Isolation API for Voice AI Agents Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-17 21:35",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent",
+          "API"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Nemotron 3.5 Decision",
+        "url": "https://www.producthunt.com/products/nvidia",
+        "summary": "Intelligent Decision-Making for AI Agents Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-17 21:40",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "postmote",
+        "url": "https://www.producthunt.com/products/postmote",
+        "summary": "Give your AI agent its own email inbox Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-17 21:37",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Monid: Free Social API",
+        "url": "https://www.producthunt.com/products/monid",
+        "summary": "Scrape TikTok, YouTube, Reddit for free. Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-17 21:57",
+        "section": "一人公司",
+        "keywords": [
+          "API",
+          "TikTok"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 10
+    },
+    {
+      "source": "极客公园",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 7
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 20
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 5
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 49
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 12
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 30
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 40
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 16
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1474,
+      "kept": 2
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 4
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 4
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 1
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 3
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 8
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 6
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
+    }
+  ]
+}
