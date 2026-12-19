@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20 06:54",
+  "window_hours": 24,
+  "stats": {
+    "raw": 228,
+    "deduped": 190,
+    "scored_in": 32,
+    "picked": 13
+  },
+  "sections": {
+    "内容变现": [
+      {
+        "title": "金饰克价微跌，周生生克价1110元",
+        "url": "https://36kr.com/newsflashes/4118772622856454?f=rss",
+        "summary": "12月19日，国内黄金饰品价格对比显示，多家黄金珠宝品牌公布的境内足金首饰价格较昨日有所调整，周生生报价1110元/克，较昨日跌9元；周大福报价1111元/克，较昨日跌5元；老凤祥报价1106元/克，较昨日跌9元。（界面）",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "报价"
+        ],
+        "strong_signals": [
+          "报价"
+        ],
+        "money_signals": [
+          "报价"
+        ],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "DFIRST",
+        "url": "https://www.producthunt.com/products/dfirst",
+        "summary": "One shared Claude Code agent for marketing teams Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-19 15:51",
+        "section": "内容变现",
+        "keywords": [
+          "Claude",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Tickabee",
+        "url": "https://www.producthunt.com/products/tickabee",
+        "summary": "Schedule social media inside ChatGPT and Claude Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-19 11:44",
+        "section": "内容变现",
+        "keywords": [
+          "GPT",
+          "Claude"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "AI Search Console by Writesonic",
+        "url": "https://www.producthunt.com/products/writesonic-2",
+        "summary": "Search Console for ChatGPT: from mention to conversion Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-19 08:18",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "AI工具与产品": [
+      {
+        "title": "腾讯WorkBuddy内置模型已接入Qwen4-Max",
+        "url": "https://36kr.com/newsflashes/4118772085903360?f=rss",
+        "summary": "36氪获悉，腾讯WorkBuddy内置模型宣布已接入Qwen4-Max。Qwen4-Max是最新一代千问大模型，基于Qwen4全新结构，拥有2.4万亿参数，具备原生视觉能力，支持百万token上下文窗口。腾讯WorkBuddy方面表示，因资源紧张，订阅用户优先调用，未来有资源会逐步面向所有用户开放。",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "大模型"
+        ],
+        "strong_signals": [
+          "订阅"
+        ],
+        "money_signals": [
+          "订阅"
+        ],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Once UI 3.x",
+        "url": "https://www.producthunt.com/products/once-ui-for-figma",
+        "summary": "The design system your AI agent writes, checks and runs Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-19 22:40",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Botato",
+        "url": "https://www.producthunt.com/products/botato-2",
+        "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-效率"
+        ],
+        "published": "2026-12-19 22:29",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Agentrail",
+        "url": "https://www.producthunt.com/products/agentrail-2",
+        "summary": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-19 21:29",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "跨境出海": [
+      {
+        "title": "国家级物流大数据平台“物流有数”发布",
+        "url": "https://36kr.com/newsflashes/4118921646526466?f=rss",
+        "summary": "12月19日，在以“数联物流网、智汇产业链”为主题的中国数联第二届科技创新暨生态伙伴大会上，国家级物流大数据平台“物流有数”正式发布。作为物流供应链行业国家数据公共基础设施，平台承担国家物流一张网的数据联接中枢和标准规范接口职能，推动公共数据资源开发利用。平台打通区域、行业和物流枢纽间的信息共享堵点，支持各类经营主体数据互联对接，提供灵活便捷的入口、交互和联接方式，提供基础、通用和垂类公共服务。（央视新闻）",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "跨境出海",
+        "keywords": [
+          "平台",
+          "供应链",
+          "物流"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "Swytchcode Agent Policies",
+        "url": "https://www.producthunt.com/products/swytchcode",
+        "summary": "Control how AI agents access and execute APIs Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-19 20:30",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent",
+          "API"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+        "url": "https://narioinc.github.io/sentinel-v2/",
+        "summary": "HN 3 points / 2 comments",
+        "sources": [
+          "HackerNews-独立开发"
+        ],
+        "published": "2026-12-19 20:10",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+        "url": "https://github.com/kate8382/AURA",
+        "summary": "HN 1 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-20 02:05",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "tinytoken",
+        "url": "https://www.producthunt.com/products/tinytoken",
+        "summary": "Track AI agent usage & resume chats from your Mac menu bar Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-19 19:24",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 6
+    },
+    {
+      "source": "极客公园",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 2
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 4
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 46
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 15
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 30
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 41
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1481,
+      "kept": 0
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 1
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 1
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 3
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 3
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    }
+  ]
+}
