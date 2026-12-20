@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21 07:05",
+  "window_hours": 24,
+  "stats": {
+    "raw": 215,
+    "deduped": 186,
+    "scored_in": 29,
+    "picked": 11
+  },
+  "sections": {
+    "AI工具与产品": [
+      {
+        "title": "苹果CEO称AI应以人为中心，帮助用户拓展创造力",
+        "url": "https://36kr.com/newsflashes/4120095452680448?f=rss",
+        "summary": "当地时间12月15日，苹果CEO约翰·特努斯（John Ternus）在接受采访时表示，苹果将坚持以人为中心的AI发展理念，将人工智能视为能够持续扩展的技术和能力，帮助人们开展创作，而非取代人的创造力。他举例称，在德国访问期间，苹果团队走访了一家建筑事务所，一名员工利用编程开发了多款应用，以改善工作流程。此外，摄影师、设计师等创意工作者也开始借助AI掌握新的技能，完成过去难以实现的工作。特努斯表示，创作者的作品、艺术和设计仍是核心，AI",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "人工智能",
+          "工具",
+          "工作流"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+        "url": "https://www.qbitai.com/2026/12/518072.html",
+        "summary": "俄罗斯方块专治顶级AI",
+        "sources": [
+          "量子位"
+        ],
+        "published": "2026-12-20 20:53",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "GPT",
+          "Claude"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Hue",
+        "url": "https://www.producthunt.com/products/hue-5",
+        "summary": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-20 21:54",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Perch",
+        "url": "https://www.producthunt.com/products/perch-15",
+        "summary": "Your AI coding agents, in the Mac notch Discussion | Link",
+        "sources": [
+          "ProductHunt-AI",
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-20 20:58",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "Swytchcode Agent Policies",
+        "url": "https://www.producthunt.com/products/swytchcode",
+        "summary": "Control how AI agents access and execute APIs Discussion | Link",
+        "sources": [
+          "ProductHunt-开发者工具"
+        ],
+        "published": "2026-12-20 21:02",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent",
+          "API"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Bonsai-Mac – local coding agent on 16+GB Macs for long running tasks",
+        "url": "https://github.com/tchekov/bonsai-mac",
+        "summary": "HN 2 points / 0 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-21 06:30",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+        "url": "https://aiunderstanding.org/agents",
+        "summary": "HN 3 points / 2 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-21 05:28",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Claude"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+        "url": "https://motionscript.dev",
+        "summary": "HN 6 points / 5 comments",
+        "sources": [
+          "HackerNews-ShowHN"
+        ],
+        "published": "2026-12-21 03:30",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "pagent",
+        "url": "https://www.producthunt.com/products/pagent/launches/pagent",
+        "summary": "A/B tests without the work. Your AI Experiment Engineer Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-20 11:53",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Wellows 2.0",
+        "url": "https://www.producthunt.com/products/wellows-3/launches/wellows-2-0",
+        "summary": "Get cited in ChatGPT and Google AI, and stay cited Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-20 17:01",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "GPT"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Bifura",
+        "url": "https://www.producthunt.com/products/bifura/launches/bifura",
+        "summary": "See your website the way AI agents do Discussion | Link",
+        "sources": [
+          "ProductHunt-营销"
+        ],
+        "published": "2026-12-20 17:16",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "Agent"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 9
+    },
+    {
+      "source": "极客公园",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 1
+    },
+    {
+      "source": "雷锋网",
+      "ok": true,
+      "fetched": 20,
+      "kept": 17
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 35
+    },
+    {
+      "source": "ProductHunt-营销",
+      "ok": true,
+      "fetched": 50,
+      "kept": 9
+    },
+    {
+      "source": "ProductHunt-效率",
+      "ok": true,
+      "fetched": 50,
+      "kept": 29
+    },
+    {
+      "source": "ProductHunt-开发者工具",
+      "ok": true,
+      "fetched": 50,
+      "kept": 30
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 4
+    },
+    {
+      "source": "OpenAI官方",
+      "ok": true,
+      "fetched": 1481,
+      "kept": 0
+    },
+    {
+      "source": "SimonWillison",
+      "ok": true,
+      "fetched": 30,
+      "kept": 2
+    },
+    {
+      "source": "LatentSpace",
+      "ok": true,
+      "fetched": 20,
+      "kept": 0
+    },
+    {
+      "source": "Stripe博客",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "HackerNews-独立开发",
+      "ok": true,
+      "fetched": 40,
+      "kept": 3
+    },
+    {
+      "source": "HackerNews-ShowHN",
+      "ok": true,
+      "fetched": 40,
+      "kept": 40
+    },
+    {
+      "source": "HackerNews-营收",
+      "ok": true,
+      "fetched": 40,
+      "kept": 6
+    },
+    {
+      "source": "ModernRetail",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "RetailDive",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    },
+    {
+      "source": "Amazon官方",
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
+    }
+  ]
+}
