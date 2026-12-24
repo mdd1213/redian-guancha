@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25 07:07",
+  "window_hours": 24,
+  "stats": {
+    "raw": 206,
+    "deduped": 204,
+    "scored_in": 33,
+    "picked": 9
+  },
+  "sections": {
+    "其他": [
+      {
+        "title": "从论坛到全球市场，一门“创客”生意的十余年",
+        "url": "https://www.tmtpost.com/8252423.html",
+        "summary": "事实上，数字化建设的成本很大程度上取决于实施与应用方式。SAP ERP云采用基于订阅的定价模式，企业可以根据当前业务需求选择相应功能，并随着业务发展逐步扩展。预配置的标准化卓越实践，也有助于减少成本高昂的定制开发，提高实施成本的可预测性。",
+        "sources": [
+          "钛媒体"
+        ],
+        "published": "2026-12-24 20:22",
+        "section": "其他",
+        "keywords": [],
+        "strong_signals": [
+          "订阅",
+          "定价"
+        ],
+        "money_signals": [
+          "定价",
+          "订阅"
+        ],
+        "score": 11.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "AI工具与产品": [
+      {
+        "title": "面壁智能首届Tech Day：端侧AI开始算商业账",
+        "url": "https://36kr.com/p/4124616297320454?f=rss",
+        "summary": "12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，亮相了原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM，并披露了利用AI自主研发训练框架、优化计算算子和适配芯片的最新进展。 过去几年，大模型行业的竞争主要发生在云端，模型厂商通过扩大参数规模、增加训练算力，不断刷新智能上限。而面壁智能选择了一条不同的技术路线：提高单位参数所承载的智能水平，将云端旗舰模型的能力逐步迁移",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "大模型",
+          "Agent",
+          "智能体",
+          "算力",
+          "芯片",
+          "训练"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+        "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "从一人公司到睡大觉的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+        "sources": [
+          "爱范儿"
+        ],
+        "published": "2026-12-24 13:37",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "大模型",
+          "公众号",
+          "一人公司"
+        ],
+        "strong_signals": [
+          "一人公司"
+        ],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "36氪AI测评「2026年度AI产品名册」征集启动",
+        "url": "https://36kr.com/p/4124458231222281?f=rss",
+        "summary": "2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。 过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。 与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。 在此背景下， 36氪AI测评正式启动「202",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "大模型",
+          "Agent",
+          "工作流"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "sources": [
+          "TechCrunch-AI"
+        ],
+        "published": "2026-12-25 06:32",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Agent",
+          "API"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+        "url": "https://www.ithome.com/1/047/239.htm",
+        "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节 。 警方介绍，鉴于视频发布者鲁某 立即删除了 该视频，并未造成大面积传播影响，警方对其进行了严肃批评教育。 ",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-25 00:17",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "人工智能",
+          "平台",
+          "流量"
+        ],
+        "strong_signals": [
+          "标识"
+        ],
+        "money_signals": [],
+        "score": 9.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "北京太空算力创新中心与中国能源研究会签署战略合作协议",
+        "url": "https://36kr.com/newsflashes/4126174529198848?f=rss",
+        "summary": "36氪获悉，北京太空算力创新中心与中国能源研究会举行战略合作协议签约仪式。未来，双方将依托中国能源研究会标准工作体系，联合推进“太空算力+能源”术语、数据、测评等标准建设；聚焦新能源场站智能运维与功率预测、电网及输电通道天基巡检、油气长输管道与海洋平台监测、荒漠戈壁光伏基地生态监测、重点用能单位碳排放监测核算、零碳园区与绿色算力中心等典型场景开展示范项目建设；联合推动绿色低碳先进技术示范工程等重点项目；建立会员单位与产业链企业供需对接机",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "算力",
+          "平台"
+        ],
+        "strong_signals": [
+          "会员"
+        ],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
+        "url": "https://www.ithome.com/1/047/237.htm",
+        "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的 全链路打通 。 据介绍， 该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型 ，在保障训练精度的同时，实现端到端训练算效达到海外主流算力平台官方框架的 1.48 倍， 单样本算力租",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-24 23:55",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "算力",
+          "训练",
+          "平台",
+          "公众号"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "抖音重拳出击：近一个月处置烟花爆竹类违规内容 5.7 万条、违规账号 720 个",
+        "url": "https://www.ithome.com/1/047/179.htm",
+        "summary": "IT之家 12 月 24 日消息，抖音今日发文称，元旦临近，平台发现部分账号以 “跨年烟花” 为噱头，通过短视频、直播等形式展示烟花爆竹，并使用黑话暗语、隐蔽伪装等方式将用户诱导至站外违规交易；还有账号展示使用自制发射器燃放超标类烟花爆竹、在官方禁止燃放区域燃放等危险行为，存在安全隐患，易引发模仿。 对此，平台已启动专项治理行动。近一个月， 平台共处置烟花爆竹类违规内容 5.7 万条 、违规直播间 1300 余个、违规账号 720 个。",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-24 19:31",
+        "section": "内容变现",
+        "keywords": [
+          "平台",
+          "短视频",
+          "直播",
+          "抖音"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 9
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 10
+    },
+    {
+      "source": "雷锋网",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 502: Bad Gateway"
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4
+    },
+    {
+      "source": "钛媒体",
+      "ok": true,
+      "fetched": 20,
+      "kept": 20
+    },
+    {
+      "source": "IT之家",
+      "ok": true,
+      "fetched": 60,
+      "kept": 60
+    },
+    {
+      "source": "InfoQ中国",
+      "ok": true,
+      "fetched": 20,
+      "kept": 20
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 50
+    }
+  ]
+}
