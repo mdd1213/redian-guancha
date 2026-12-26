@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27 06:57",
+  "window_hours": 24,
+  "stats": {
+    "raw": 128,
+    "deduped": 127,
+    "scored_in": 16,
+    "picked": 4
+  },
+  "sections": {
+    "AI工具与产品": [
+      {
+        "title": "华硕 a 豆 microSD 存储卡 8GB 上市：读速 100MB/s，售 25.9 元",
+        "url": "https://www.ithome.com/1/047/970.htm",
+        "summary": "IT之家 12 月 26 日消息，华硕 a 豆存储卡新增了 8GB 版本，与之前推出的大容量红色版本不同，8GB 版本采用陨石灰配色，定价为 25.9 元。 京东 华硕（ASUS）a 豆存储卡 a 豆存储卡 8GB 25.9 元 直达链接 该产品为 microSD HC 规格存储卡，卡面印有 adol 品牌标识以及 V10、A1、U1 等性能等级标识，外壳采用环氧树脂材质，尺寸约 11mm × 15mm × 1mm。 性能方面，这款存储",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-26 20:07",
+        "section": "AI工具与产品",
+        "keywords": [
+          "芯片"
+        ],
+        "strong_signals": [
+          "定价",
+          "标识"
+        ],
+        "money_signals": [
+          "定价"
+        ],
+        "score": 12.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "韩国总统李在明发文力推全民 AI：不能把命脉交给他国民营企业",
+        "url": "https://www.ithome.com/1/047/982.htm",
+        "summary": "IT之家 12 月 26 日消息，韩国总统李在明 12 月 26 日在 X 平台发帖，就政府全民 AI 服务 ModuAI 表态，称 AI 已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业 。帖文附有一段 SBS 字幕新闻视频。 李在明表示，外国 AI 虽暂时免费，但随时可能被随意封锁、转为付费、使用费无限制地大幅上调；即便最坏情况下仍能无限制使用的主权 AI 是必需的，希望公众理解并配合。帖文称，欠缺的只是便利层面的问题；",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-26 22:00",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "工具",
+          "平台"
+        ],
+        "strong_signals": [
+          "付费"
+        ],
+        "money_signals": [
+          "付费"
+        ],
+        "score": 11.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "马斯克回应 xAI 与 Anthropic 技术差距：我们的成立时间只有对方一半、OpenAI 四分之一，当年创办 OpenAI 只是当副业",
+        "url": "https://www.ithome.com/1/047/976.htm",
+        "summary": "IT之家 12 月 26 日消息，马斯克今天在 X 上回应网友关于 xAI 为何在前沿大模型领域落后 Anthropic 的提问时表示，xAI 的成立时间只有 Anthropic 的一半、OpenAI 的四分之一。 随后，他又从另一角度反问，如果让当前的超级智能（SI）公司去创办 SpaceX 和特斯拉，它们能否做到，而且他当年创办 OpenAI 只是把它当副业。 当地时间 12 月 25 日，X 用户 @Bitbug15（SegWit",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-26 20:46",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "大模型",
+          "副业"
+        ],
+        "strong_signals": [
+          "副业"
+        ],
+        "money_signals": [
+          "副业"
+        ],
+        "score": 11.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+        "url": "https://www.ithome.com/1/047/920.htm",
+        "summary": "IT之家 12 月 26 日消息，金融科技公司 Fintool 创始人尼古拉斯 · 布斯塔曼特（Nicolas Bustamante）根据马斯克此前披露的训练规模和时间，估算了 SpaceXAI 训练新一代 3.6 万亿参数 Grok 模型所需的算力成本。马斯克则回应称“Bullseye”（正中靶心）。 按照他的估算，以 SpaceX 使用 22 万块英伟达 GB300 连续运行 20 天计算，单次训练的自有硬件成本约为 2.44 亿美",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-26 16:38",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "算力",
+          "训练",
+          "报价"
+        ],
+        "strong_signals": [
+          "报价"
+        ],
+        "money_signals": [
+          "报价"
+        ],
+        "score": 11.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 6
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 2
+    },
+    {
+      "source": "雷锋网",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 1
+    },
+    {
+      "source": "钛媒体",
+      "ok": true,
+      "fetched": 16,
+      "kept": 11
+    },
+    {
+      "source": "IT之家",
+      "ok": true,
+      "fetched": 60,
+      "kept": 60
+    },
+    {
+      "source": "InfoQ中国",
+      "ok": true,
+      "fetched": 20,
+      "kept": 5
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 40
+    }
+  ]
+}
