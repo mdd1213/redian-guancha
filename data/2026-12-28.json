@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28 06:58",
+  "window_hours": 24,
+  "stats": {
+    "raw": 129,
+    "deduped": 129,
+    "scored_in": 11,
+    "picked": 6
+  },
+  "sections": {
+    "内容变现": [
+      {
+        "title": "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台",
+        "url": "https://www.ithome.com/1/048/175.htm",
+        "summary": "IT之家 12 月 27 日消息，据中新社报道，中国国际电子商务中心主任徐兴锋 26 日在江西南昌表示，商务部大数据监测显示，今年 1 月至 11 月的重点监测平台智能穿戴产品网上零售额同比增长 14.5%，其中智能手表增长 18.7%、 AI 眼镜增长 83.3% 。 IT之家注：2026 中国（南昌）智能穿戴产业对接活动当天（26 日）在南昌举行。2026 南昌智能经济展示体验活动同期举办，集中展示智能穿戴、智能终端、智能家居等领域",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-27 15:53",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "平台"
+        ],
+        "strong_signals": [
+          "补贴"
+        ],
+        "money_signals": [
+          "补贴"
+        ],
+        "score": 9.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "税务部门回应“个人所得税”App 更名“个人税费”：办税功能、办理流程等均不变",
+        "url": "https://www.ithome.com/1/048/251.htm",
+        "summary": "IT之家 12 月 27 日消息，12 月 26 日，“个人所得税”App 更新 2.3.8 版，更名为“个人税费”，引发关注。 12 月 27 日，税务部门发布 12366 热点问答称， 本次仅修改视觉图标 ，办税功能、办理流程、登录方式均不变，全部历史办税缴费记录、申报和提交资料完整保留，不影响正常使用。 IT之家附官方问答如下： 问：“个人税费”是什么新的 App 吗？ 答：不是的，“个人税费”指的是目前大家常用的“个人所得税”A",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-27 21:34",
+        "section": "内容变现",
+        "keywords": [
+          "平台"
+        ],
+        "strong_signals": [
+          "标识"
+        ],
+        "money_signals": [],
+        "score": 6.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "AI工具与产品": [
+      {
+        "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+        "url": "https://www.qbitai.com/2026/12/519770.html",
+        "summary": "终极目标是亲手下架Claude Code",
+        "sources": [
+          "量子位"
+        ],
+        "published": "2026-12-27 10:20",
+        "section": "AI工具与产品",
+        "keywords": [
+          "Claude",
+          "Agent"
+        ],
+        "strong_signals": [
+          "下架"
+        ],
+        "money_signals": [],
+        "score": 9,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "国家数据局：我国智算规模达 308 万 PFLOPS",
+        "url": "https://www.ithome.com/1/048/211.htm",
+        "summary": "IT之家 12 月 27 日消息，据中青报 26 日从国家数据局了解到，截至目前， 我国智算规模已达 308 万 PFLOPS （每秒千万亿次浮点运算）。 IT之家注：智能算力（智算）主要指面向 AI 训练与推理的算力，由 GPU 等加速芯片主导，区别于由 CPU 主导的基础算力（通算）。 据了解，2027 年我国将深化全国一体化数据市场建设。具体举措包括： 面向重点行业，聚焦制约数据流通利用的堵点卡点，研究形成涵盖数据产权、收益分配、",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-27 17:50",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "人工智能",
+          "算力",
+          "芯片",
+          "GPU",
+          "推理",
+          "训练"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "sources": [
+          "TechCrunch-AI"
+        ],
+        "published": "2026-12-28 03:32",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "Gemini"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "Second Brain for AI 4.2",
+        "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+        "summary": "One open-source memory for Claude, ChatGPT and Cursor Discussion | Link",
+        "sources": [
+          "ProductHunt-AI"
+        ],
+        "published": "2026-12-27 22:37",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "GPT",
+          "Claude"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 7,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 0,
+      "kept": 0
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 1
+    },
+    {
+      "source": "雷锋网",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 1
+    },
+    {
+      "source": "钛媒体",
+      "ok": true,
+      "fetched": 19,
+      "kept": 19
+    },
+    {
+      "source": "IT之家",
+      "ok": true,
+      "fetched": 60,
+      "kept": 60
+    },
+    {
+      "source": "InfoQ中国",
+      "ok": true,
+      "fetched": 20,
+      "kept": 4
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 37
+    }
+  ]
+}
