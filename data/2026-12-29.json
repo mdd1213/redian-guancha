@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 07:06",
+  "window_hours": 24,
+  "stats": {
+    "raw": 154,
+    "deduped": 154,
+    "scored_in": 20,
+    "picked": 8
+  },
+  "sections": {
+    "AI工具与产品": [
+      {
+        "title": "南京启动首批词元券（Token 券）兑付，单个主体最高补贴 500 万元",
+        "url": "https://www.ithome.com/1/048/720.htm",
+        "summary": "IT之家 12 月 28 日消息，南京市工信局、市财政局今日印发《关于组织 2026—2027 年南京市词元券（第一批）兑付的通知》，启动南京市首批词元券（Token 券）兑付工作。 据通知，词元券主要支持用算主体围绕 模型训练、模型部署推理、智能产品开发应用 等开展技术研发、产品开发、应用创新相关业务。对高校院所等科技创新主体，主要支持科学研究产学研合作、产业化项目等。支持 OPC 社区采购智算服务为入驻的 OPC 主体提供服务。 词",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-28 19:28",
+        "section": "AI工具与产品",
+        "keywords": [
+          "算力",
+          "推理",
+          "训练",
+          "OPC"
+        ],
+        "strong_signals": [
+          "补贴",
+          "OPC"
+        ],
+        "money_signals": [
+          "补贴"
+        ],
+        "score": 15.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "蚂蚁灵光、阿福已规模化应用真武AI芯片算力",
+        "url": "https://36kr.com/newsflashes/4131830754764544?f=rss",
+        "summary": "36氪获悉，蚂蚁百灵最新开源的原生多模态MoE模型Ling-3.3-flash已适配平头哥真武系列AI芯片。目前，蚂蚁集团联合平头哥已完成Qwen、Ling、DeepSeek、Kimi等多款模型在真武AI芯片上的适配与推理优化，多项关键性能指标显著超越默认部署基线。���模型适配和推理优化外，双方的合作还进一步延伸至实际应用，真武AI芯片已为阿福、灵光等产品提供推理算力，在高并发环境中平稳承接用户请求，为国产算力支撑大模型应用提供了规模",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "大模型",
+          "算力",
+          "多模态",
+          "芯片",
+          "推理",
+          "开源"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "三星三防手机 Galaxy XCover 8 渲染图曝光：改用高通芯片、8 年安卓更新",
+        "url": "https://www.ithome.com/1/048/814.htm",
+        "summary": "IT之家 12 月 29 日消息，科技媒体 SammyGuru 昨日（12 月 28 日）发布博文，分享了一组渲染图，并曝光了三星三防手机 Galaxy XCover 8 更多规格信息。 这款机型定位低于本月早些时候曝光的 Galaxy XCover 8 Pro Scan，面向想要坚固手机、又不愿为专用扫描器额外付费的企业团队。 外观方面，Galaxy XCover 8 沿用 Galaxy XCover7 设计方案，新机的黑色斜纹背壳已",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-29 06:41",
+        "section": "AI工具与产品",
+        "keywords": [
+          "芯片"
+        ],
+        "strong_signals": [
+          "付费"
+        ],
+        "money_signals": [
+          "付费"
+        ],
+        "score": 10.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等",
+        "url": "https://www.ithome.com/1/048/773.htm",
+        "summary": "IT之家 12 月 28 日消息，摩尔线程今晚公告称，拟在 2026 摩尔线程 MUSA 开发者大会（12 月 29 日至 30 日在北京中关村国际创新中心举行）发布应用于 AI 大模型训练、推理等场景的新产品。 IT之家附新产品基本情况及进展： MTT S6000 及相关 AI 基础设施产品 MTT S6000 系继公司 MTT S5000 后的新一代驱动 AI 基础设施核心算力的旗舰级 GPU，主要面向云端大模型训练、推理等 AI ",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-28 21:35",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "大模型",
+          "算力",
+          "GPU",
+          "推理",
+          "训练",
+          "开发者"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 9.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "内容变现": [
+      {
+        "title": "曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价",
+        "url": "https://www.ithome.com/1/048/713.htm",
+        "summary": "IT之家 12 月 28 日消息，据 Android Authority 报道，当地时间 12 月 24 日，Rabbit 宣布推出名为“R1 Rebirth”的软件更新，将其便携 AI 设备 R1 全面迁移至公司旗下的 OS3 平台。 与此同时，Rabbit 在配套的支持文档中明确表示， R1 的所有 AI 功能均不再免费 ，这一调整在服务端生效，用户即使跳过软件更新也无法规避。 根据 Rabbit 的说明，新引入的功能与此前免费提供",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-28 18:48",
+        "section": "内容变现",
+        "keywords": [
+          "AI",
+          "平台"
+        ],
+        "strong_signals": [
+          "订阅",
+          "买断"
+        ],
+        "money_signals": [
+          "订阅",
+          "买断"
+        ],
+        "score": 12.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "打假网红“铁头”敲诈勒索案二审维持原判，获刑 8 年",
+        "url": "https://www.ithome.com/1/048/760.htm",
+        "summary": "IT之家 12 月 28 日消息，据看看新闻报道，今日下午，打假网红“铁头惩恶扬善”敲诈勒索案二审宣判，维持原判。 此前一审法院认定， “铁头”董光明犯敲诈勒索罪、寻衅滋事罪，数罪并罚，判处有期徒刑 8 年，并处罚金 13 万元。 法院同时认定该团伙为恶势力组织，违法所得共计 19.5 万元，其中董光明个人获利 6 万余元。 今年 9 月 11 日下午，该案在杭州市滨江区人民法院一审公开宣判，涉案 6 名被告人全部获刑。 据看看新闻此前",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-28 20:16",
+        "section": "内容变现",
+        "keywords": [
+          "直播"
+        ],
+        "strong_signals": [
+          "处罚"
+        ],
+        "money_signals": [],
+        "score": 6.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "字节番茄系版图再扩大，海内外短剧业务完成整合",
+        "url": "https://36kr.com/p/4131651264226823?f=rss",
+        "summary": "作者 | 兰杰 编辑 | 乔芊 36氪获悉，近日TikTok旗下短剧业务已经整合进“番茄系”（包含番茄小说、红果短剧等在内的业务），与红果短剧等并列，原TikTok短剧业务负责人陈是向张超汇报。被整合的产品主要是短剧App PineDrama、站内小程序TikTok Mini Dramas等。 据接近红果人士称，TikTok的短剧业务团队已经在和他们一起开周会，调整还在进行中，没有完全落地。 此次整合的主要目的是“集中力量吃掉海外（短剧",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "小程序",
+          "TikTok"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 6,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "半年500场，黑客松正在发生什么变化？｜Live Notes",
+        "url": "https://36kr.com/p/4131273553077769?f=rss",
+        "summary": "2026苏客松现场 2026年，黑客松在国内越来越热闹。从高校社群到创业社区，从技术交流到产业创新，各类黑客松活动不断涌现。为什么大家开始热衷于办黑客松？一场黑客松究竟能带来什么？ 12月22日，我们推出了苏客松特别直播节目，邀请国内三大黑客松发起人展开了一场对话：AdventureX发起人Ryan朱浩宇、南客松发起人陈容贤，以及苏客松发起人安然。 从各自办活动的初衷，到AI带来的变化，再到黑客松的价值与争议，几位嘉宾分享了许多办赛过程",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "一人公司",
+        "keywords": [
+          "AI",
+          "直播",
+          "创业",
+          "创业社区"
+        ],
+        "strong_signals": [
+          "创业社区"
+        ],
+        "money_signals": [],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 6
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 6
+    },
+    {
+      "source": "雷锋网",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 4
+    },
+    {
+      "source": "钛媒体",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "TimeoutError: The read operation timed out"
+    },
+    {
+      "source": "IT之家",
+      "ok": true,
+      "fetched": 60,
+      "kept": 60
+    },
+    {
+      "source": "InfoQ中国",
+      "ok": true,
+      "fetched": 20,
+      "kept": 9
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 36
+    }
+  ]
+}
