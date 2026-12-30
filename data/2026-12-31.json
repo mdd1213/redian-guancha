@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 07:02",
+  "window_hours": 24,
+  "stats": {
+    "raw": 183,
+    "deduped": 183,
+    "scored_in": 27,
+    "picked": 9
+  },
+  "sections": {
+    "内容变现": [
+      {
+        "title": "美团、淘宝闪购、京东外卖发文：坚决拥护《外卖平台补贴行为规范十条》",
+        "url": "https://36kr.com/newsflashes/4134725632419591?f=rss",
+        "summary": "36氪获悉，12月30日，国家市场监督管理总局发布《外卖平台补贴行为规范十条》。美团、淘宝闪购、京东外卖相继发文表示，坚决拥护《外卖平台补贴行为规范十条》。",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "内容变现",
+        "keywords": [
+          "平台"
+        ],
+        "strong_signals": [
+          "补贴"
+        ],
+        "money_signals": [
+          "补贴"
+        ],
+        "score": 11,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "平台不得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范十条",
+        "url": "https://www.ithome.com/1/050/008.htm",
+        "summary": "IT之家 12 月 30 日消息，市场监管总局今日表示， 外卖平台“拼补贴、拼价格、控流量”问题损害平台内经营者、外卖骑手、消费者利益，挤压实体经济，加剧行业非理性竞争 。 为规范外卖平台补贴行为（IT之家注：指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为），促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展，现就有关事项公告如下。 一、外卖平台开展补贴活动应当坚持公平、合理、无歧视原",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-30 20:06",
+        "section": "内容变现",
+        "keywords": [
+          "平台",
+          "流量"
+        ],
+        "strong_signals": [
+          "补贴"
+        ],
+        "money_signals": [
+          "补贴"
+        ],
+        "score": 10.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+        "url": "https://sspai.com/post/121876",
+        "summary": "少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。 查看全文",
+        "sources": [
+          "少数派"
+        ],
+        "published": "2026-12-30 13:51",
+        "section": "内容变现",
+        "keywords": [
+          "平台"
+        ],
+        "strong_signals": [
+          "订阅"
+        ],
+        "money_signals": [
+          "订阅"
+        ],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "京东外卖坚决拥护《外卖平台补贴行为规范十条》：抵制“内卷式”竞争，保障商户与骑手权益",
+        "url": "https://www.ithome.com/1/050/023.htm",
+        "summary": "IT之家 12 月 30 日消息，京东外卖今晚发布声明称，全面拥护市场监管总局制定出台的《外卖平台补贴行为规范十条》，表示将认真贯彻落实，并按照规定内容对照自查。 京东外卖表示，深刻认同以遏制行业非理性竞争维护市场公平秩序的举措，切实保障消费者、平台内经营者及骑手合法权益。京东外卖称，将自觉抵制“内卷式”竞争，把重心聚焦于产品品质、服务质量、履约效率与技术创新。 公司提出，希望实现消费者体验升级、商户经营增效和骑手职业保障与尊严提升的多",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-30 20:58",
+        "section": "内容变现",
+        "keywords": [
+          "平台"
+        ],
+        "strong_signals": [
+          "补贴"
+        ],
+        "money_signals": [
+          "补贴"
+        ],
+        "score": 9.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "AI工具与产品": [
+      {
+        "title": "专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
+        "url": "https://36kr.com/p/4133201263732232?f=rss",
+        "summary": "���谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，但要把模型训到万亿参数，所需的卡量会增加到几万张。 当时，海外高端GPU的供应限制日趋严格，要凑齐几万张同型号的卡，LongCat团队没有把握。“我们当时不是不能用英伟达的卡，但长远来看，将来要是",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "大模型",
+          "算力",
+          "芯片",
+          "GPU",
+          "训练"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 10,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+        "url": "https://www.ithome.com/1/050/017.htm",
+        "summary": "IT之家 12 月 30 日消息，获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。 1X CEO 贝恩特 · 伯尔尼希（Bernt Børnich）当地时间 12 月 29 日发布年终公开信，宣布公司已于本月启动首批交付，产品仍处于早期阶段，暂时只向有限用户开放。 1X NEO 此前以 2 万美元 （IT之家注：现汇率约合 13.4 万元人民币） 的",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-30 20:47",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI"
+        ],
+        "strong_signals": [
+          "订阅"
+        ],
+        "money_signals": [
+          "订阅"
+        ],
+        "score": 9.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线",
+        "url": "https://36kr.com/p/4134662244574726?f=rss",
+        "summary": "作者｜黄楠 编辑｜袁斯来 12月30日，RoboSense速腾聚创正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训练、物理空间数字化等场景。 原生RGB-D空间相机SC1（图源/企业） 物理AI落地长期面临一层深层约束。随着模型的空间理解与任务规划能力持续推进，但机器人在开放环境里的动态感知稳定性不足，高质量三维真值数据",
+        "sources": [
+          "36氪"
+        ],
+        "published": "",
+        "section": "AI工具与产品",
+        "keywords": [
+          "AI",
+          "芯片",
+          "训练",
+          "供应链"
+        ],
+        "strong_signals": [],
+        "money_signals": [],
+        "score": 8,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      },
+      {
+        "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+        "url": "https://www.ithome.com/1/050/061.htm",
+        "summary": "IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断， 涉及数百名参与数据标注和模型训练的员工 。 Anthropic 发现后向 SpaceX 管理层提出交涉，SpaceX 随后关闭相关员工的模型访问权限， 并叫停利用 Anthropic 模型训练 Grok 的项目 。十余名 ",
+        "sources": [
+          "IT之家"
+        ],
+        "published": "2026-12-30 23:58",
+        "section": "AI工具与产品",
+        "keywords": [
+          "人工智能",
+          "训练"
+        ],
+        "strong_signals": [
+          "封禁"
+        ],
+        "money_signals": [],
+        "score": 7.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ],
+    "一人公司": [
+      {
+        "title": "一个 OPC 的难题，能变成另一个 OPC 的订单吗？",
+        "url": "https://www.infoq.cn/article/ulRPAFKOSfM4DKxl4r3y?utm_source=rss&utm_medium=article",
+        "summary": "点击查看原文>",
+        "sources": [
+          "InfoQ中国"
+        ],
+        "published": "2026-12-31 01:12",
+        "section": "一人公司",
+        "keywords": [
+          "OPC"
+        ],
+        "strong_signals": [
+          "OPC"
+        ],
+        "money_signals": [],
+        "score": 7.5,
+        "analysis": {
+          "选题建议": "",
+          "热点分析": "",
+          "实施方法": ""
+        }
+      }
+    ]
+  },
+  "source_health": [
+    {
+      "source": "36氪",
+      "ok": true,
+      "fetched": 30,
+      "kept": 30
+    },
+    {
+      "source": "量子位",
+      "ok": true,
+      "fetched": 10,
+      "kept": 7
+    },
+    {
+      "source": "爱范儿",
+      "ok": true,
+      "fetched": 20,
+      "kept": 5
+    },
+    {
+      "source": "雷锋网",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "少数派",
+      "ok": true,
+      "fetched": 10,
+      "kept": 5
+    },
+    {
+      "source": "钛媒体",
+      "ok": true,
+      "fetched": 17,
+      "kept": 17
+    },
+    {
+      "source": "IT之家",
+      "ok": true,
+      "fetched": 60,
+      "kept": 60
+    },
+    {
+      "source": "InfoQ中国",
+      "ok": true,
+      "fetched": 20,
+      "kept": 13
+    },
+    {
+      "source": "TechCrunch-AI",
+      "ok": true,
+      "fetched": 20,
+      "kept": 3
+    },
+    {
+      "source": "ProductHunt-AI",
+      "ok": true,
+      "fetched": 50,
+      "kept": 43
+    }
+  ]
+}
